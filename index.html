@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Steelbinder — Draw Steel Homebrew Editor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400&family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Barlow:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/app.css" />
+  <link rel="stylesheet" href="css/page.css" />
+  <style id="pageSizeStyle">@page { size: letter; margin: 0; }</style>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 29 9v14L16 30 3 23V9z' fill='%231f3a5f'/%3E%3Cpath d='M16 7v18M10 13h12' stroke='%23d9a441' stroke-width='3'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" title="Steelbinder">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 29 9v14L16 30 3 23V9z" fill="#1f3a5f" stroke="#d9a441" stroke-width="1.5"/><path d="M16 7v18M10 13h12" stroke="#d9a441" stroke-width="3"/></svg>
+      <span>Steel<b>binder</b></span>
+    </div>
+    <input id="docTitle" class="doc-title" type="text" spellcheck="false" aria-label="Document title" />
+    <span id="saveState" class="save-state">Saved</span>
+    <div class="spacer"></div>
+    <button id="btnDocs" class="btn">Documents</button>
+    <button id="btnNew" class="btn">New</button>
+    <button id="btnImport" class="btn">Import</button>
+    <div class="menu-wrap">
+      <button id="btnExport" class="btn">Export ▾</button>
+      <div id="exportMenu" class="menu menu-right">
+        <div class="menu-label">This document</div>
+        <button data-export="md"><span>Steelbinder Markdown</span><small>.md</small></button>
+        <div class="menu-label">Draw Steel Codex</div>
+        <button data-export="codex-md"><span>Codex journal document</span><small>.md</small></button>
+        <button data-export="codex-monsters"><span>Codex monsters &amp; Malice…</span><small>text</small></button>
+      </div>
+    </div>
+    <a class="btn" href="reference.html" target="_blank" rel="noopener" title="Draw Steel rules reference">Rules</a>
+    <button id="btnHelp" class="btn">Syntax</button>
+    <button id="btnPrint" class="btn primary">Print / PDF</button>
+    <button id="btnAccount" class="btn account-btn" type="button"><span class="avatar" hidden></span><span class="account-label">Sign in</span></button>
+    <input id="fileInput" type="file" accept=".md,.markdown,.txt,text/markdown,text/plain" hidden />
+  </header>
+
+  <main id="workspace">
+    <section class="pane editor-pane">
+      <div class="toolbar" id="editorToolbar"></div>
+      <div class="editor-wrap">
+        <pre id="hl" class="editor-layer" aria-hidden="true"></pre>
+        <textarea id="editor" class="editor-layer" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Document source"></textarea>
+      </div>
+      <div class="statusbar"><span id="cursorInfo">Page 1</span><span id="wordCount"></span></div>
+    </section>
+
+    <div id="divider" role="separator" aria-orientation="vertical" title="Drag to resize"></div>
+
+    <section class="pane preview-pane">
+      <div class="toolbar">
+        <label class="tb-field">Theme
+          <select id="themeSelect">
+            <option value="steel">Steel</option>
+            <option value="quest">Quest (classic adventure)</option>
+            <option value="parchment">Parchment</option>
+            <option value="ink">Ink (print-friendly)</option>
+            <option value="night">Night</option>
+          </select>
+        </label>
+        <label class="tb-field">Paper
+          <select id="paperSelect">
+            <option value="letter">Letter</option>
+            <option value="a4">A4</option>
+          </select>
+        </label>
+        <div class="spacer"></div>
+        <span id="overflowInfo" class="overflow-info" hidden></span>
+        <span id="pageCount" class="muted"></span>
+        <div class="zoom">
+          <button id="zoomOut" class="icon-btn" title="Zoom out">−</button>
+          <button id="zoomLabel" class="zoom-label" title="Fit width">80%</button>
+          <button id="zoomIn" class="icon-btn" title="Zoom in">+</button>
+        </div>
+      </div>
+      <div id="previewScroll">
+        <div id="pages" class="theme-steel"></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="docsDialog" class="dialog">
+    <div class="dialog-head">
+      <h2>Your documents</h2>
+      <button class="icon-btn" data-close>✕</button>
+    </div>
+    <p id="docsStorageNote" class="muted small">Documents are stored in this browser (localStorage). Export to .md to back them up.</p>
+    <ul id="docList" class="doc-list"></ul>
+    <div class="dialog-foot">
+      <button id="btnLoadExample" class="btn">New from example</button>
+      <button class="btn" data-close>Close</button>
+    </div>
+  </dialog>
+
+  <dialog id="helpDialog" class="dialog wide-dialog">
+    <div class="dialog-head">
+      <h2>Syntax reference</h2>
+      <button class="icon-btn" data-close>✕</button>
+    </div>
+    <div class="help">
+      <p>Write regular <b>Markdown</b> (headings, lists, tables, images, links, raw HTML). Steelbinder adds layout commands and Draw Steel blocks. Every snippet is also in the editor toolbar menus.</p>
+
+      <h3>Layout</h3>
+      <table>
+        <tr><td><code>\page</code></td><td>Start a new page</td></tr>
+        <tr><td><code>\column</code></td><td>Jump to the next column</td></tr>
+        <tr><td><code>\toc</code></td><td>Table of contents built from <code>#</code> and <code>##</code> headings</td></tr>
+        <tr><td><code>\footer Chapter 1</code></td><td>Running footer from this page on (<code>\footer</code> alone clears it)</td></tr>
+        <tr><td><code>\tab Part 1</code></td><td>Side thumb-tab on the outer page edge from this page on (<code>\tab</code> alone clears it)</td></tr>
+        <tr><td><code>\nopagenum</code></td><td>Hide the page number on this page</td></tr>
+        <tr><td><code>\vspace 40</code></td><td>Add 40px of vertical space</td></tr>
+      </table>
+
+      <h3>Headings</h3>
+      <table>
+        <tr><td><code># Title</code></td><td>Chapter title, spans both columns</td></tr>
+        <tr><td><code>## Section</code></td><td>Section heading (appears in the table of contents)</td></tr>
+        <tr><td><code>### Subsection</code></td><td>Subsection, e.g. "A1. Hyena Patrol" or "Title: Marked by Fire"</td></tr>
+        <tr><td><code>#### Run-in</code></td><td>Small heading, e.g. "Encounter Adjustments"</td></tr>
+        <tr><td><code>[text](#slug)</code></td><td>Link to any heading: lowercase, spaces become dashes</td></tr>
+        <tr><td><code>**Label:** text</code></td><td>A paragraph starting with a bold label gets a hanging indent (story hooks, outcomes, clues)</td></tr>
+      </table>
+
+      <h3>Blocks</h3>
+      <p>Open a block with <code>:::name</code> on its own line and close it with <code>:::</code>. Add classes after the name, e.g. <code>:::note wide</code> spans both columns.</p>
+      <table>
+        <tr><td><code>:::cover</code></td><td>Full-bleed cover page. <code>---</code> lines become ornament rules; images span the width</td></tr>
+        <tr><td><code>:::title</code></td><td>Centered full-page title</td></tr>
+        <tr><td><code>:::note</code> <code>:::sidebar</code></td><td>Callouts</td></tr>
+        <tr><td><code>:::box</code></td><td>Framed box with diamond ornaments; a first <code>####</code> heading becomes its centered title</td></tr>
+        <tr><td><code>:::table</code></td><td>Table with an ornamented caption from its first <code>####</code> heading</td></tr>
+        <tr><td><code>:::figure</code></td><td>Map or picture with a small-caps title (first heading) and an italic caption</td></tr>
+        <tr><td><code>:::art page</code></td><td>Full-bleed image covering the whole page</td></tr>
+        <tr><td><code>:::art top 45</code></td><td>Full-bleed image over the top 45% of the page (<code>bottom</code> also works)</td></tr>
+        <tr><td><code>:::read</code></td><td>Read-aloud text for the Director</td></tr>
+        <tr><td><code>:::quote</code></td><td>Centered epigraph; last paragraph is the attribution</td></tr>
+        <tr><td><code>:::wide</code></td><td>Content spanning both columns</td></tr>
+      </table>
+
+      <h3>Draw Steel blocks</h3>
+      <p><code>:::ability</code>, <code>:::trait</code>, <code>:::test</code>, <code>:::item</code>, <code>:::malice</code> and <code>:::statblock</code> understand these lines:</p>
+<pre>### Ability Name | 3 Wrath      ← heading; text after | is the cost
+*Flavor text in italics.*
+Keywords: Melee, Strike, Weapon
+Type: Main action
+Distance: Melee 1
+Target: One creature
+Power Roll + Might:           (or 2d10 + 2)
+- ≤11: 3 + M damage           (also &lt;=11, t1)
+- 12-16: 6 + M damage         (also t2)
+- 17+: 9 + M damage           (also t3)
+Effect: Any "Label: text" line becomes a bold field.</pre>
+      <p>Tier lines (<code>≤11:</code>, <code>12-16:</code>, <code>17+:</code>, <code>Natural 19-20:</code>) also work in ordinary text, so a bold test name followed by tier lines makes an inline test. Potency markers like <code>M&lt;2</code> or <code>A&lt;1</code> become badges.</p>
+      <p>Several <code>###</code> headings in one block make several cards. In <code>:::malice</code>, text before the first <code>###</code> is the block's intro.</p>
+
+      <h3>Stat blocks</h3>
+<pre>:::statblock
+name: Ashfang Skulk
+level: Level 2 Minion Harrier
+keywords: Beast, Fire
+ev: EV 4 for four minions
+size: 1S
+speed: 7
+stamina: 5
+stability: 0
+free strike: 2
+immunity: Fire 3
+weakness: Cold 3
+movement: Climb
+with captain: +2 bonus to speed
+might: +0
+agility: +2
+reason: -2
+intuition: +1
+presence: -1
+
+### Ability or Trait | Signature Ability
+...ability lines as above...
+:::</pre>
+      <p>Header lines end at the first <code>###</code> heading or <code>---</code> line. The header colour follows the role in <code>level</code> (harrier, brute, hexer, leader…). In a stat block, a <code>2d10 + 3</code> line is shown next to the ability name, and icons are picked from the keywords: melee, ranged, area, triggered, trait, or villain action (cost contains "Villain Action").</p>
+
+      <h3>Hazards, terrain &amp; negotiations</h3>
+<pre>:::terrain                     :::negotiation
+name: Ember Vent               name: Old Harrow
+level: Level 1 Hazard Hexer    interest: 2
+ev: EV 3                       patience: 3
+description: A burning crack.  impression: 4
+stamina: 9                     language: Caelian
+size: One square
+                               ## Motivations
+### Deactivate                Legacy: What appeals to it.
+...
+### Activate                  ## Pitfalls
+...                            Greed: What ends the talk.
+:::                            :::</pre>
+
+      <h3>Referencing the rules</h3>
+      <p>Link to any heading in the <a href="reference.html" target="_blank" rel="noopener">Draw Steel rules</a>. Hovering a link in the preview shows the rule. Type <code>[[</code> or use <b>Draw Steel → Link to a rule…</b> to search.</p>
+      <pre>The target is [[Grabbed|grabbed]] and [[Prone]].
+[[Censor > Judgment]]     narrow by chapter or parent heading
+[[combat/flanking]]       exact id from the Rules reference URL</pre>
+      <p>To print a rule's full text in your document, embed it (<b>Draw Steel → Embed a rule…</b>). Anything you write inside the block is added after the rule.</p>
+      <pre>:::rule Flanking
+:::</pre>
+      <p>A name that can't be found is underlined in red. In the Codex export, links become plain text and embedded rules are written out in full.</p>
+
+      <h3>Exporting to the Draw Steel Codex</h3>
+      <p><b>Export → Codex journal document</b> saves plain Markdown. Drag the file onto the Codex journal to turn it into a journal document; long documents are split into linked parts. Images need web links (http…) or the Codex can't find them.</p>
+      <p><b>Export → Codex monsters &amp; Malice</b> converts every <code>:::statblock</code> and <code>:::malice</code> block into the text format read by the Codex importer <i>MCDM Monsters (text)</i> (Import Assets). Hazards, hero abilities and items aren't monsters, so they're only in the journal export.</p>
+
+      <h3>Shortcuts</h3>
+      <table>
+        <tr><td><kbd>Ctrl/⌘ S</kbd></td><td>Save now (saving is automatic)</td></tr>
+        <tr><td><kbd>Ctrl/⌘ B</kbd> / <kbd>I</kbd></td><td>Bold / italic</td></tr>
+        <tr><td><kbd>Ctrl/⌘ Enter</kbd></td><td>Insert page break</td></tr>
+        <tr><td>Double-click a page</td><td>Jump to it in the editor</td></tr>
+      </table>
+      <p class="muted small">Steelbinder is an unofficial fan tool. Draw Steel is a trademark of MCDM Productions, LLC; this tool is not affiliated with or endorsed by MCDM.</p>
+    </div>
+  </dialog>
+
+  <dialog id="authDialog" class="dialog auth-dialog">
+    <div class="dialog-head">
+      <h2 id="authTitle">Sign in</h2>
+      <button class="icon-btn" data-close>✕</button>
+    </div>
+
+    <div class="auth-view" data-view="unconfigured" hidden>
+      <p>Accounts aren't set up for this copy of Steelbinder, so documents are kept in this browser only.</p>
+      <p class="muted small">To turn on sign-in (email code and Discord) and cloud sync, create a free Supabase project, run <code>supabase/schema.sql</code>, and add the project URL and anon key to <code>js/config.js</code>. The README has step-by-step instructions.</p>
+    </div>
+
+    <div class="auth-view" data-view="signin" hidden>
+      <p class="muted small">Sign in to sync your documents between browsers and devices. Without an account, everything stays in this browser.</p>
+      <button id="authDiscord" class="btn discord-btn" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18.2 18.2 0 0 0-5.6 0L8.6 3a19.5 19.5 0 0 0-4.9 1.5C.6 9.1-.3 13.6.2 18a19.7 19.7 0 0 0 6 3l1.3-2.1a12.8 12.8 0 0 1-2-1l.5-.4a14 14 0 0 0 12 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.6 19.6 0 0 0 6-3c.5-5.1-.9-9.6-3.5-13.6ZM8 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg>
+        Continue with Discord
+      </button>
+      <p id="authDiscordNote" class="muted small" hidden>Discord sign-in needs Steelbinder served from a web address (http or https), not opened as a file. Email codes work either way.</p>
+      <div class="auth-or"><span>or use your email</span></div>
+      <form id="authEmailForm" class="auth-form">
+        <input id="authEmail" type="email" required autocomplete="email" placeholder="you@example.com" aria-label="Email address" />
+        <button class="btn primary" type="submit">Email me a code</button>
+      </form>
+    </div>
+
+    <div class="auth-view" data-view="code" hidden>
+      <p>We sent a sign-in code to <b id="authEmailShown"></b>. Enter it below.</p>
+      <form id="authCodeForm" class="auth-form">
+        <input id="authCode" class="code-input" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="123456" aria-label="Sign-in code" />
+        <button class="btn primary" type="submit">Sign in</button>
+      </form>
+      <div class="auth-links">
+        <button id="authResend" class="link-btn" type="button">Send a new code</button>
+        <button id="authBack" class="link-btn" type="button">Use a different email</button>
+      </div>
+    </div>
+
+    <div class="auth-view" data-view="account" hidden>
+      <div class="account-card">
+        <span id="acctAvatar" class="avatar big"></span>
+        <div>
+          <div id="acctName" class="acct-name"></div>
+          <div id="acctDetail" class="muted small"></div>
+        </div>
+      </div>
+      <p id="syncStatus" class="sync-status"></p>
+      <div class="dialog-foot">
+        <button id="authSignOut" class="btn" type="button">Sign out</button>
+        <button id="authSync" class="btn primary" type="button">Sync now</button>
+      </div>
+      <p class="auth-clear"><button id="authSignOutClear" class="link-btn danger" type="button">Sign out and remove documents from this browser</button></p>
+    </div>
+
+    <p id="authError" class="auth-error" role="alert" hidden></p>
+  </dialog>
+
+  <dialog id="ruleDialog" class="dialog wide-dialog rule-dialog">
+    <div class="dialog-head">
+      <h2>Reference a rule</h2>
+      <button class="icon-btn" data-close>✕</button>
+    </div>
+    <div class="rule-top">
+      <div class="seg-group" role="group" aria-label="How to reference the rule">
+        <button type="button" class="seg" data-rule-mode="link">Link <code>[[ ]]</code></button>
+        <button type="button" class="seg" data-rule-mode="embed">Embed text <code>:::rule</code></button>
+      </div>
+      <input id="ruleQuery" type="search" placeholder="Search the rules: flanking, grabbed, judgment…" autocomplete="off" spellcheck="false" aria-label="Search the rules" />
+    </div>
+    <div class="rule-body">
+      <ul id="ruleList" class="rule-list"></ul>
+      <div id="rulePreview" class="rule-preview rp"></div>
+    </div>
+    <div class="dialog-foot">
+      <span class="muted small rule-foot-note">A link shows the rule on hover and opens it in the Rules reference. An embed prints the rule's full text in your document.</span>
+      <button class="btn" data-close>Cancel</button>
+      <button id="ruleInsert" class="btn primary" type="button">Insert link</button>
+    </div>
+  </dialog>
+
+  <div id="rulePop" class="rule-pop" hidden>
+    <div id="rulePopBody" class="rp"></div>
+    <a id="rulePopOpen" class="rule-pop-open" href="reference.html" target="_blank" rel="noopener">Open in Rules reference ↗</a>
+  </div>
+
+  <dialog id="codexDialog" class="dialog wide-dialog">
+    <div class="dialog-head">
+      <h2>Export monsters to the Codex</h2>
+      <button class="icon-btn" data-close>✕</button>
+    </div>
+    <p class="small" id="codexSummary"></p>
+    <ol class="small codex-steps">
+      <li>Copy the text below, or download it.</li>
+      <li>In the Draw Steel Codex, open <b>Import Assets</b> and choose the importer <b>MCDM Monsters (text)</b>.</li>
+      <li>Paste the text and import. Monsters land in the Bestiary; Malice features become a monster group.</li>
+    </ol>
+    <ul id="codexWarnings" class="codex-warnings small"></ul>
+    <textarea id="codexText" class="codex-text" readonly spellcheck="false"></textarea>
+    <div class="dialog-foot">
+      <button id="codexDownload" class="btn">Download .txt</button>
+      <button id="codexCopy" class="btn primary">Copy to clipboard</button>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="vendor/marked.min.js"></script>
+  <script src="vendor/purify.min.js"></script>
+  <script src="srd/heroes/index.js"></script>
+  <script src="js/rules.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/export.js"></script>
+  <script src="js/snippets.js"></script>
+  <script src="js/sample.js"></script>
+  <script src="js/app.js"></script>
+  <script src="vendor/supabase.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/cloud.js"></script>
+</body>
+</html>

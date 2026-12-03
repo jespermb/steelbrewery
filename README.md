@@ -1,0 +1,114 @@
+# Steelbinder
+
+A GM Binder–style homebrew editor for **Draw Steel**. Write Markdown on the left and see print-ready, two-column book pages on the right, with Draw Steel ability cards, power roll tiers, monster stat blocks, Malice features, tests and treasure.
+
+## Running it
+
+There's no build step and no server needed. Open `index.html` in a browser.
+
+If you'd rather serve it:
+
+```sh
+python3 -m http.server 8000   # then open http://localhost:8000
+```
+
+Fonts load from Google Fonts. `marked`, `DOMPurify` and `supabase-js` (2.45.4) are vendored in `vendor/`.
+
+## Features
+
+- Live two-column page preview (Letter or A4) with Steel, Quest (classic adventure), Parchment, Ink and Night themes
+- Draw Steel blocks: `:::ability`, `:::trait`, `:::test`, `:::item`, `:::malice`, `:::statblock`, `:::terrain` (hazards / dynamic terrain), `:::negotiation`
+- Stat blocks with role-coloured headers, ability icons, inline `2d10` rolls, potency badges (`M<2`) and villain actions
+- Inline tests anywhere: tier lines (`≤11:`, `12-16:`, `17+:`, `Natural 19-20:`) in ordinary text
+- Adventure layout: `:::cover`, chapter titles spanning both columns, side thumb-tabs (`\tab`), framed boxes, captioned ornament tables (`:::table`), maps and figures, full-bleed art (`:::art page|top|bottom`), hanging-indent `**Label:**` paragraphs, and cross-reference links to any heading
+- Layout commands: `\page`, `\column`, `\toc`, `\footer`, `\tab`, `\nopagenum`, `\vspace`
+- Callouts: `:::note`, `:::sidebar`, `:::read`, `:::quote`, `:::box`, `:::wide`, `:::title`
+- Overflow warnings when a page holds more than fits
+- Multiple documents, saved automatically in the browser's localStorage
+- Optional accounts (one-time email code or Discord) that sync documents between browsers and devices
+- Export to the Draw Steel Codex: a journal-ready Markdown file (drag onto the Codex journal), and monster/Malice text for the Codex importer *MCDM Monsters (text)* (Import Assets)
+- Import and export `.md`, and print to PDF (use the browser's "Save as PDF" with margins set to *None* and background graphics on)
+- Syntax highlighting, toolbar snippets, and the preview follows the editor cursor. Double-click a page to jump to its source.
+
+Click **Syntax** in the app for the full reference.
+
+## Rules reference
+
+**Rules** in the top bar opens `reference.html`, the *Draw Steel: Heroes* rules text, as one page per chapter:
+
+- A chapter sidebar with an outline that follows your scroll position
+- Search across section names and the full text. Press `/` to jump to the search box.
+- A link to every heading (`reference.html#/combat/flanking`)
+- **Copy block** on every ability card, which copies it as a Steelbinder `:::ability` block to paste into your document
+
+### Referencing rules in a document
+
+- `[[Flanking]]` links to a rule. Hovering the link in the preview shows the rule text, and clicking opens it in the reference. `[[Grabbed|grabbed]]` changes the link text. `[[Censor > Judgment]]` narrows the search by chapter or parent heading. `[[combat/flanking]]` uses the exact id from a reference URL.
+- `:::rule Flanking` … `:::` prints the rule's full text in the document, with its source. Abilities come out as Steelbinder ability cards.
+- Type `[[` or use **Draw Steel → Link to a rule… / Embed a rule…** to search the rules and insert either one.
+- Unknown names are underlined in red. In the Codex journal export, links become plain text and embedded rules are written out in full.
+
+The Markdown chapters are in `srd/heroes/*.md` and come from the [Steel Compendium](https://steelcompendium.io) (`SteelCompendium/data-rules-md`). To update them:
+
+```sh
+git clone --depth 1 https://github.com/SteelCompendium/data-rules-md.git /tmp/data-rules-md
+python3 tools/build-srd.py /tmp/data-rules-md
+```
+
+The script also writes `srd/heroes/js/*.js`, which wrap each chapter so the reference works when opened straight from disk. It never loads the whole book at once: chapters load as you open them, and search loads the rest the first time you search.
+
+## Accounts and cloud sync (optional)
+
+Steelbinder works with no account. To let people sign in and sync their documents, connect it to a free [Supabase](https://supabase.com) project:
+
+1. **Create a project** at supabase.com.
+2. **Create the table.** Open *SQL Editor → New query*, paste in `supabase/schema.sql`, and click *Run*. This creates a `documents` table with row-level security, so each user can only read and write their own documents.
+3. **Add your keys.** In *Project Settings → API*, copy the *Project URL* and the *anon public* key into `js/config.js`. The anon key is meant to be public.
+4. **Turn on email codes.** Go to *Authentication → Emails → Templates → Magic Link*. Replace the link with the code, for example:
+   ```html
+   <h2>Your Steelbinder sign-in code</h2>
+   <p>Enter this code in Steelbinder: <strong>{{ .Token }}</strong></p>
+   ```
+   Do the same in the *Confirm signup* template, which goes to first-time users. Supabase's built-in mailer only sends a few emails per hour. For real use, set up your own SMTP server under *Project Settings → Authentication → SMTP*.
+5. **Turn on Discord.**
+   - In the [Discord Developer Portal](https://discord.com/developers/applications), create an application. Under *OAuth2*, add the redirect `https://<your-project>.supabase.co/auth/v1/callback`, then copy the *Client ID* and *Client Secret*.
+   - In Supabase, open *Authentication → Sign In / Providers → Discord*, turn it on, and paste the ID and secret.
+6. **Allow your site's address.** In *Authentication → URL Configuration*, set the *Site URL* to where Steelbinder is hosted. Add it under *Redirect URLs* too, along with `http://localhost:8000` for local testing.
+
+Discord sign-in needs Steelbinder served over http(s), so use `python3 -m http.server` or real hosting. Email codes also work when `index.html` is opened as a file.
+
+How sync behaves:
+
+- Documents are still saved in the browser first, so editing works offline.
+- When you're signed in, changes upload a couple of seconds after you stop typing. Steelbinder also syncs when the tab regains focus and once a minute.
+- If the same document changed on two devices between syncs, both versions are kept. Your local one is renamed *"(conflict copy)"*.
+- Deleting a document deletes it everywhere.
+- *Sign out* keeps your documents in that browser. *Sign out and remove documents from this browser* syncs first, then clears them, which is useful on a shared computer.
+- The untouched example document is never uploaded.
+
+## Files
+
+| Path | Purpose |
+|------|---------|
+| `index.html` | App shell and syntax reference |
+| `js/render.js` | Markdown + Draw Steel block parser |
+| `js/export.js` | Draw Steel Codex exports (journal Markdown, monster importer text) |
+| `js/config.js` | Supabase URL and anon key (empty = offline only) |
+| `js/cloud.js` | Sign-in (email code, Discord) and document sync |
+| `supabase/schema.sql` | Database table and security rules for sync |
+| `js/app.js` | Editor, preview, storage, dialogs |
+| `js/snippets.js` | Toolbar snippet menus |
+| `js/sample.js` | Example document shown on first launch |
+| `css/page.css` | Page/book styles and themes |
+| `css/app.css` | Editor UI styles |
+| `assets/` | Placeholder art and map used by the example and snippets |
+| `reference.html`, `js/reference.js`, `css/reference.css` | Rules reference page |
+| `srd/heroes/` | Draw Steel rules chapters (Markdown + generated loader scripts) |
+| `tools/build-srd.py` | Rebuilds `srd/heroes/` from Steel Compendium Markdown |
+| `js/rules.js` | Resolves `[[rule]]` links and `:::rule` embeds against the rules |
+
+---
+
+Steelbinder is an independent product published under the DRAW STEEL Creator License and is not affiliated with MCDM Productions, LLC. DRAW STEEL © 2026 MCDM Productions, LLC.
+
+The rules text in `srd/` is from *Draw Steel: Heroes*, used under the [DRAW STEEL Creator License](https://www.mcdmproductions.com/draw-steel-creator-license). The Markdown conversion is by the Steel Compendium.

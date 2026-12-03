@@ -1,0 +1,14 @@
+/*
+ * Steelbinder cloud settings.
+ *
+ * Leave these empty to run Steelbinder fully offline (documents stay in this browser).
+ * Fill them in to turn on sign-in (email code + Discord) and cloud sync.
+ * See README.md → "Accounts and cloud sync" for the Supabase setup.
+ *
+ * The anon key is meant to be public: row-level security in supabase/schema.sql
+ * keeps every user's documents private.
+ */
+window.SteelbinderConfig = {
+  supabaseUrl: '', // e.g. 'https://abcdefghijkl.supabase.co'
+  supabaseAnonKey: '', // Project Settings → API → anon public key
+};

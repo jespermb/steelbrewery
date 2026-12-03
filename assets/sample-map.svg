@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <defs>
+    <pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#7d93a8" stroke-opacity=".35"/></pattern>
+    <radialGradient id="t" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3f6b4a"/><stop offset="1" stop-color="#22402c"/></radialGradient>
+  </defs>
+  <rect width="600" height="420" fill="#e6edf3"/>
+  <path d="M0 300C120 260 180 330 300 300S480 220 600 260V420H0z" fill="#d3dde6"/>
+  <path d="M60 80c60-20 120 10 150 60s10 110-40 130" fill="none" stroke="#7a5b3c" stroke-width="14" stroke-linecap="round"/>
+  <g fill="url(#t)" stroke="#e9f1f4" stroke-width="3">
+    <circle cx="470" cy="90" r="46"/><circle cx="540" cy="160" r="38"/><circle cx="120" cy="360" r="42"/><circle cx="330" cy="150" r="34"/>
+  </g>
+  <g fill="#9aa4ad" stroke="#5f6870" stroke-width="2"><path d="M250 260l18-14 22 6 4 20-20 10-22-6z"/><path d="M420 320l14-10 18 4 2 16-16 8-16-6z"/></g>
+  <rect width="600" height="420" fill="url(#g)"/>
+  <g font-family="Georgia,serif" font-weight="700" text-anchor="middle">
+    <rect x="20" y="150" width="90" height="90" fill="#3b3b3b" fill-opacity=".75" stroke="#c9a45a" stroke-width="3"/>
+    <text x="65" y="190" fill="#e8c77d" font-size="16">HERO</text><text x="65" y="210" fill="#e8c77d" font-size="16">START</text>
+    <g fill="#b3261e" stroke="#fff" stroke-width="2"><circle cx="400" cy="230" r="13"/><circle cx="440" cy="250" r="13"/><circle cx="380" cy="270" r="13"/><circle cx="500" cy="260" r="20"/></g>
+    <g fill="#fff" font-size="10"><text x="400" y="234">M</text><text x="440" y="254">M</text><text x="380" y="274">M</text><text x="500" y="264" font-size="12">B</text></g>
+  </g>
+</svg>
