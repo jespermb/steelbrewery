@@ -62,7 +62,7 @@ The script also writes `srd/heroes/js/*.js`, which wrap each chapter so the refe
 Steelbinder works with no account. To let people sign in and sync their documents, connect it to a free [Supabase](https://supabase.com) project:
 
 1. **Create a project** at supabase.com.
-2. **Create the table.** The Cloudflare build does this for you (see *Deploying* below). To do it by hand, open *SQL Editor → New query*, paste in `supabase/migrations/20261209000000_documents.sql`, and click *Run*. This creates a `documents` table with row-level security, so each user can only read and write their own documents.
+2. **Create the table.** The Cloudflare deploy does this for you (see *Deploying* below). To do it by hand, open *SQL Editor → New query*, paste in `supabase/migrations/20261209000000_documents.sql`, and click *Run*. This creates a `documents` table with row-level security, so each user can only read and write their own documents.
 3. **Add your keys.** In *Project Settings → API*, copy the *Project URL* and the *anon public* key into `js/config.js`. The anon key is meant to be public.
 4. **Turn on email codes.** Go to *Authentication → Emails → Templates → Magic Link*. Replace the link with the code, for example:
    ```html
@@ -88,17 +88,14 @@ How sync behaves:
 
 ## Deploying
 
-Deploy with Cloudflare Pages connected to the GitHub repository:
+Deploy with Cloudflare Workers connected to the GitHub repository (*Workers & Pages → Create → Import a repository*). `wrangler.jsonc` holds the settings, so the defaults are fine: no build command, deploy command `npx wrangler deploy`.
 
-1. In the Cloudflare dashboard, go to *Workers & Pages → Create → Pages → Connect to Git* and pick the repository.
-2. Build settings:
-   - **Production branch:** `main`
-   - **Build command:** `bash tools/cloudflare-build.sh`
-   - **Build output directory:** `_site`
-3. **Database (optional).** Under *Settings → Variables and Secrets*, add a secret `SUPABASE_DB_URL` for the Production environment. Use the **Session pooler** connection string from *Supabase → Connect*. If the password contains special characters, URL-encode them.
-4. If you use sign-in, add the site address (for example `https://steelbinder.pages.dev`) in Supabase under *Authentication → URL Configuration*, as the *Site URL* and a *Redirect URL*.
+On every deploy, `wrangler deploy` first runs `tools/cloudflare-build.sh`. On `main` it applies any new files in `supabase/migrations/` (`supabase db push`), then it copies only the site files to `_site`, which is what gets published. If a migration fails, the deploy fails and the live site stays as it was. Other branches never touch the database.
 
-On every push to `main`, the build script applies any new files in `supabase/migrations/` (`supabase db push`), then publishes only the site files. If a migration fails, the deploy fails and the live site stays as it was. Other branches get preview deployments and never touch the database. Without `SUPABASE_DB_URL` the migration step is skipped.
+1. **Database (optional).** In the Worker's *Settings → Build → Build variables and secrets*, add a secret `SUPABASE_DB_URL`. Use the **Session pooler** connection string from *Supabase → Connect*, and URL-encode special characters in the password. Put it under *Build* variables: the Worker's runtime *Variables and Secrets* aren't available while building. Without it, the migration step is skipped.
+2. If you use sign-in, add the site address (for example `https://steelbrewery.<you>.workers.dev`) in Supabase under *Authentication → URL Configuration*, as the *Site URL* and a *Redirect URL*.
+
+The same script also works on Cloudflare Pages: use `bash tools/cloudflare-build.sh` as the build command and `_site` as the output directory.
 
 To change the database, add a new file such as `supabase/migrations/20270115120000_add_tags.sql` (the timestamp sets the order). Never edit a migration that has already been applied: it won't run again.
 
@@ -114,7 +111,8 @@ Every table must have row-level security so users only reach their own rows: `en
 | `js/config.js` | Supabase URL and anon key (empty = offline only) |
 | `js/cloud.js` | Sign-in (email code, Discord) and document sync |
 | `supabase/migrations/` | Database migrations for sync (table and security rules) |
-| `tools/cloudflare-build.sh` | Cloudflare Pages build: runs migrations, then collects the site files |
+| `wrangler.jsonc` | Cloudflare Workers deploy settings (runs the build, publishes `_site`) |
+| `tools/cloudflare-build.sh` | Build step: runs migrations, then collects the site files |
 | `js/app.js` | Editor, preview, storage, dialogs |
 | `js/snippets.js` | Toolbar snippet menus |
 | `js/sample.js` | Example document shown on first launch |

@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Cloudflare Pages build command: bash tools/cloudflare-build.sh   (output directory: _site)
+# Build step for Cloudflare. wrangler.jsonc runs it on every `wrangler deploy` (Workers Builds);
+# on Cloudflare Pages, use it as the build command with output directory _site.
 #
 # 1. On the production branch, applies new Supabase migrations when SUPABASE_DB_URL is set.
 #    Preview branches never touch the database.
@@ -8,10 +9,11 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 PROD_BRANCH="${PRODUCTION_BRANCH:-main}"
+BRANCH="${WORKERS_CI_BRANCH:-${CF_PAGES_BRANCH:-}}"   # Workers Builds / Pages
 if [ -z "${SUPABASE_DB_URL:-}" ]; then
   echo "SUPABASE_DB_URL is not set, skipping migrations."
-elif [ "${CF_PAGES_BRANCH:-}" != "$PROD_BRANCH" ]; then
-  echo "Branch '${CF_PAGES_BRANCH:-unknown}' is not $PROD_BRANCH, skipping migrations."
+elif [ "$BRANCH" != "$PROD_BRANCH" ]; then
+  echo "Branch '${BRANCH:-unknown}' is not $PROD_BRANCH, skipping migrations."
 else
   echo "Applying Supabase migrations..."
   npx -y supabase@3.5.0 db push --remote "$SUPABASE_DB_URL" --yes

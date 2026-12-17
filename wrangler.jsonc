@@ -1,0 +1,13 @@
+// Cloudflare Workers deploy settings (used by `npx wrangler deploy` in Workers Builds).
+// The build step applies Supabase migrations on main, then copies only the site files to _site.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "steelbrewery",
+  "compatibility_date": "2026-12-10",
+  "build": {
+    "command": "bash tools/cloudflare-build.sh"
+  },
+  "assets": {
+    "directory": "./_site"
+  }
+}
