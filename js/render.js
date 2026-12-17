@@ -521,6 +521,25 @@ ${md(bodyMd)}
     return '';
   }
 
+  // :::cover [art=URL] [dark|light] [noframe]
+  //   art=     full-page background image (quote the URL if it has spaces)
+  //   dark     shades the page so the light text stays readable on bright art
+  //   light    dark text on a light page (washes out art behind it)
+  //   noframe  hides the double border
+  function renderCover(node) {
+    pageCtx.classes.add('cover-page');
+    let art = '';
+    const rest = String(node.args || '').replace(/(?:^|\s)art=(?:"([^"]*)"|'([^']*)'|(\S+))/i, (_, a, b, c) => {
+      art = (a || b || c || '').trim();
+      return ' ';
+    });
+    const flags = classList(rest).split(' ').filter(Boolean);
+    if (art) pageCtx.art.push(`<img class="art-img art-page" src="${esc(art)}" alt="">`);
+    if (flags.includes('dark')) pageCtx.classes.add('cover-dark');
+    else if (flags.includes('light')) pageCtx.classes.add('cover-light');
+    return `<div class="cover ${flags.join(' ')}">\n${renderNodes(node.children)}\n</div>`;
+  }
+
   /* ---------- Rules references ---------- */
 
   // [[Flanking]] → link to the rules reference (js/rules.js)
@@ -576,7 +595,7 @@ ${md(bodyMd)}
       case 'block': {
         if (n.name === 'art') return renderArt(n);
         if (n.name === 'rule') return renderRule(n);
-        if (n.name === 'cover') pageCtx.classes.add('cover-page');
+        if (n.name === 'cover') return renderCover(n);
         const base = GENERIC[n.name] || 'block-' + n.name;
         if (base === 'box') return `<div class="box ${classList(n.args)}"><div class="box-inner">\n${renderNodes(n.children)}\n</div></div>`;
         return `<div class="${base} ${classList(n.args)}">\n${renderNodes(n.children)}\n</div>`;

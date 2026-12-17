@@ -201,6 +201,20 @@ Something more dramatic.
 *A one-line pitch for the adventure.*
 :::
 ` },
+        { label: 'Cover page with art', hint: ':::cover art=', text: S`:::cover art=https://example.com/cover.jpg dark
+# Adventure Title
+
+---
+
+### A Quest for Draw Steel
+
+## Director Book
+
+---
+
+*A one-line pitch for the adventure.*
+:::
+` },
         { label: 'Chapter opener', hint: '# + \\tab', text: S`\tab Part 1: Chapter Name
 # Part 1: Chapter Name
 

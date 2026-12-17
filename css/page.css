@@ -1041,6 +1041,26 @@ p + .inline-tiers { margin-top: 2px; }
 .cover hr::before { left: -4px; }
 .cover hr::after { right: -4px; }
 
+/* Cover options: :::cover art=URL dark | light | noframe */
+.page.cover-dark .page-content {
+  background: linear-gradient(180deg, rgba(8, 12, 18, 0.74) 0%, rgba(8, 12, 18, 0.42) 45%, rgba(8, 12, 18, 0.8) 100%);
+}
+.page.cover-page.cover-light {
+  background: #efe8d8;
+  background-image: radial-gradient(ellipse at 50% 30%, rgba(255, 255, 255, 0.6), transparent 70%);
+  color: #1e1b16;
+}
+.page.cover-light .page-content { background: rgba(245, 240, 228, 0.6); }
+.cover.light,
+.cover.light h1,
+.cover.light h2,
+.cover.light h3 { color: #1e1b16; }
+.cover.light { border-color: #4a3f2c; outline-color: #4a3f2c; }
+.cover.light hr,
+.cover.light hr::before,
+.cover.light hr::after { background: #4a3f2c; }
+.cover.noframe { border: 0; outline: 0; }
+
 /* ---------- Side tab ---------- */
 
 .page-tab { display: none; }

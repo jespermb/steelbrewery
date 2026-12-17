@@ -20,7 +20,7 @@ Fonts load from Google Fonts. `marked`, `DOMPurify` and `supabase-js` (2.45.4) a
 - Draw Steel blocks: `:::ability`, `:::trait`, `:::test`, `:::item`, `:::malice`, `:::statblock`, `:::terrain` (hazards / dynamic terrain), `:::negotiation`
 - Stat blocks with role-coloured headers, ability icons, inline `2d10` rolls, potency badges (`M<2`) and villain actions
 - Inline tests anywhere: tier lines (`≤11:`, `12-16:`, `17+:`, `Natural 19-20:`) in ordinary text
-- Adventure layout: `:::cover`, chapter titles spanning both columns, side thumb-tabs (`\tab`), framed boxes, captioned ornament tables (`:::table`), maps and figures, full-bleed art (`:::art page|top|bottom`), hanging-indent `**Label:**` paragraphs, and cross-reference links to any heading
+- Adventure layout: `:::cover` (with `art=URL` for a full-page background, `dark` / `light` for readable text over it, `noframe` to drop the border), chapter titles spanning both columns, side thumb-tabs (`\tab`), framed boxes, captioned ornament tables (`:::table`), maps and figures, full-bleed art (`:::art page|top|bottom`), hanging-indent `**Label:**` paragraphs, and cross-reference links to any heading
 - Layout commands: `\page`, `\column`, `\toc`, `\footer`, `\tab`, `\nopagenum`, `\vspace`
 - Callouts: `:::note`, `:::sidebar`, `:::read`, `:::quote`, `:::box`, `:::wide`, `:::title`
 - Overflow warnings when a page holds more than fits
