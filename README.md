@@ -102,6 +102,8 @@ On every push to `main`, the build script applies any new files in `supabase/mig
 
 To change the database, add a new file such as `supabase/migrations/20270115120000_add_tags.sql` (the timestamp sets the order). Never edit a migration that has already been applied: it won't run again.
 
+Every table must have row-level security so users only reach their own rows: `enable row level security`, grant access to `authenticated` only (never `anon`), and add a policy for each of select, insert, update and delete on `(select auth.uid()) = user_id`. See `supabase/migrations/20261217000000_documents_access.sql`.
+
 ## Files
 
 | Path | Purpose |
