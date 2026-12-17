@@ -28,7 +28,7 @@
 \column
 
 :::sidebar
-### Using Steelbinder
+### Using Steel Brewery
 Type on the left, see the book on the right. The **Text**, **Draw Steel**, **Adventure** and **Layout** menus above the editor insert every block shown in this example. Press **Syntax** for the full reference.
 
 Start a new page with **\page** and jump to the next column with **\column**, each on its own line. Pages that overflow get a red outline.

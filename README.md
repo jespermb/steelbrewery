@@ -1,4 +1,4 @@
-# Steelbinder
+# Steel Brewery
 
 A GM Binder–style homebrew editor for **Draw Steel**. Write Markdown on the left and see print-ready, two-column book pages on the right, with Draw Steel ability cards, power roll tiers, monster stat blocks, Malice features, tests and treasure.
 
@@ -39,12 +39,12 @@ Click **Syntax** in the app for the full reference.
 - A chapter sidebar with an outline that follows your scroll position
 - Search across section names and the full text. Press `/` to jump to the search box.
 - A link to every heading (`reference.html#/combat/flanking`)
-- **Copy block** on every ability card, which copies it as a Steelbinder `:::ability` block to paste into your document
+- **Copy block** on every ability card, which copies it as a Steel Brewery `:::ability` block to paste into your document
 
 ### Referencing rules in a document
 
 - `[[Flanking]]` links to a rule. Hovering the link in the preview shows the rule text, and clicking opens it in the reference. `[[Grabbed|grabbed]]` changes the link text. `[[Censor > Judgment]]` narrows the search by chapter or parent heading. `[[combat/flanking]]` uses the exact id from a reference URL.
-- `:::rule Flanking` … `:::` prints the rule's full text in the document, with its source. Abilities come out as Steelbinder ability cards.
+- `:::rule Flanking` … `:::` prints the rule's full text in the document, with its source. Abilities come out as Steel Brewery ability cards.
 - Type `[[` or use **Draw Steel → Link to a rule… / Embed a rule…** to search the rules and insert either one.
 - Unknown names are underlined in red. In the Codex journal export, links become plain text and embedded rules are written out in full.
 
@@ -59,28 +59,28 @@ The script also writes `srd/heroes/js/*.js`, which wrap each chapter so the refe
 
 ## Accounts and cloud sync (optional)
 
-Steelbinder works with no account. To let people sign in and sync their documents, connect it to a free [Supabase](https://supabase.com) project:
+Steel Brewery works with no account. To let people sign in and sync their documents, connect it to a free [Supabase](https://supabase.com) project:
 
 1. **Create a project** at supabase.com.
 2. **Create the table.** The Cloudflare deploy does this for you (see *Deploying* below). To do it by hand, open *SQL Editor → New query*, paste in `supabase/migrations/20261209000000_documents.sql`, and click *Run*. This creates a `documents` table with row-level security, so each user can only read and write their own documents.
 3. **Add your keys.** In *Project Settings → API*, copy the *Project URL* and the *anon public* key into `js/config.js`. The anon key is meant to be public.
 4. **Turn on email codes.** Go to *Authentication → Emails → Templates → Magic Link*. Replace the link with the code, for example:
    ```html
-   <h2>Your Steelbinder sign-in code</h2>
-   <p>Enter this code in Steelbinder: <strong>{{ .Token }}</strong></p>
+   <h2>Your Steel Brewery sign-in code</h2>
+   <p>Enter this code in Steel Brewery: <strong>{{ .Token }}</strong></p>
    ```
    Do the same in the *Confirm signup* template, which goes to first-time users. Supabase's built-in mailer only sends a few emails per hour. For real use, set up your own SMTP server under *Project Settings → Authentication → SMTP*.
 5. **Turn on Discord.**
    - In the [Discord Developer Portal](https://discord.com/developers/applications), create an application. Under *OAuth2*, add the redirect `https://<your-project>.supabase.co/auth/v1/callback`, then copy the *Client ID* and *Client Secret*.
    - In Supabase, open *Authentication → Sign In / Providers → Discord*, turn it on, and paste the ID and secret.
-6. **Allow your site's address.** In *Authentication → URL Configuration*, set the *Site URL* to where Steelbinder is hosted. Add it under *Redirect URLs* too, along with `http://localhost:8000` for local testing.
+6. **Allow your site's address.** In *Authentication → URL Configuration*, set the *Site URL* to where Steel Brewery is hosted. Add it under *Redirect URLs* too, along with `http://localhost:8000` for local testing.
 
-Discord sign-in needs Steelbinder served over http(s), so use `python3 -m http.server` or real hosting. Email codes also work when `index.html` is opened as a file.
+Discord sign-in needs Steel Brewery served over http(s), so use `python3 -m http.server` or real hosting. Email codes also work when `index.html` is opened as a file.
 
 How sync behaves:
 
 - Documents are still saved in the browser first, so editing works offline.
-- When you're signed in, changes upload a couple of seconds after you stop typing. Steelbinder also syncs when the tab regains focus and once a minute.
+- When you're signed in, changes upload a couple of seconds after you stop typing. Steel Brewery also syncs when the tab regains focus and once a minute.
 - If the same document changed on two devices between syncs, both versions are kept. Your local one is renamed *"(conflict copy)"*.
 - Deleting a document deletes it everywhere.
 - *Sign out* keeps your documents in that browser. *Sign out and remove documents from this browser* syncs first, then clears them, which is useful on a shared computer.
@@ -126,6 +126,6 @@ Every table must have row-level security so users only reach their own rows: `en
 
 ---
 
-Steelbinder is an independent product published under the DRAW STEEL Creator License and is not affiliated with MCDM Productions, LLC. DRAW STEEL © 2026 MCDM Productions, LLC.
+Steel Brewery is an independent product published under the DRAW STEEL Creator License and is not affiliated with MCDM Productions, LLC. DRAW STEEL © 2026 MCDM Productions, LLC.
 
 The rules text in `srd/` is from *Draw Steel: Heroes*, used under the [DRAW STEEL Creator License](https://www.mcdmproductions.com/draw-steel-creator-license). The Markdown conversion is by the Steel Compendium.

@@ -133,7 +133,7 @@
         const btn = document.createElement('button');
         btn.className = 'copy-ability';
         btn.type = 'button';
-        btn.title = 'Copy as a Steelbinder :::ability block';
+        btn.title = 'Copy as a Steel Brewery :::ability block';
         btn.textContent = 'Copy block';
         btn.addEventListener('click', async () => {
           await copyText(cardToBlock(bq));
@@ -186,7 +186,7 @@
         html;
       decorate(article, chapter);
       current = slug;
-      document.title = `${chapter.name} — Draw Steel Rules — Steelbinder`;
+      document.title = `${chapter.name} — Draw Steel Rules — Steel Brewery`;
       markNav(slug);
     }
     const target = anchor && document.getElementById(anchor);
@@ -232,7 +232,7 @@
     spyRaf = requestAnimationFrame(spy);
   });
 
-  /* ---------- Ability card → Steelbinder block ---------- */
+  /* ---------- Ability card → Steel Brewery block ---------- */
 
   const clean = (s) => s.replace(/[📏🎯]/gu, '').replace(/\s+/g, ' ').trim();
 

@@ -85,7 +85,7 @@
     saveSettings();
     editor.value = doc.content;
     titleInput.value = doc.title;
-    document.title = `${doc.title} — Steelbinder`;
+    document.title = `${doc.title} — Steel Brewery`;
     editor.scrollTop = 0;
     editor.setSelectionRange(0, 0);
     lastCursorPage = -1;
@@ -265,7 +265,7 @@
     if (!current) return;
     current.title = titleInput.value.trim() || 'Untitled';
     current.updated = Date.now();
-    document.title = `${current.title} — Steelbinder`;
+    document.title = `${current.title} — Steel Brewery`;
     clearTimeout(saveTimer);
     saveTimer = setTimeout(persistDocs, 400);
   });
@@ -941,7 +941,7 @@
         if (current === d) {
           settings.currentId = to;
           titleInput.value = title;
-          document.title = `${title} — Steelbinder`;
+          document.title = `${title} — Steel Brewery`;
         }
       });
       upserts.forEach((r) => {
@@ -965,7 +965,7 @@
         const top = editor.scrollTop;
         editor.value = current.content;
         titleInput.value = current.title;
-        document.title = `${current.title} — Steelbinder`;
+        document.title = `${current.title} — Steel Brewery`;
         editor.setSelectionRange(Math.min(sel[0], editor.value.length), Math.min(sel[1], editor.value.length));
         editor.scrollTop = top;
         updateHighlight();

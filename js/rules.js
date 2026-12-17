@@ -201,7 +201,7 @@
       .replace(/\s+/g, ' ')
       .trim();
 
-  /** An SRD ability (h6 + table) → the body of a Steelbinder :::ability block. */
+  /** An SRD ability (h6 + table) → the body of a Steel Brewery :::ability block. */
   function abilityToBlock(lines) {
     const out = [];
     let tableRow = 0;
@@ -247,7 +247,7 @@
   }
 
   /**
-   * SRD Markdown → Steelbinder Markdown: abilities become :::ability blocks,
+   * SRD Markdown → Steel Brewery Markdown: abilities become :::ability blocks,
    * sidebars become :::note, and headings are shifted below `topLevel`.
    */
   function toSteelbinder(md, topLevel, baseLevel) {
@@ -285,7 +285,7 @@
 
   /**
    * A section ready to render: {title, chapter, book, ability, md}
-   * `md` is Steelbinder Markdown without the section heading
+   * `md` is Steel Brewery Markdown without the section heading
    * (for an ability, it is the :::ability block body including its name).
    */
   function section(e) {

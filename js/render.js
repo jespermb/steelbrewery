@@ -1,5 +1,5 @@
 /*
- * Steelbinder renderer
+ * Steel Brewery renderer
  * Turns Markdown + Draw Steel block syntax into an array of page objects.
  *
  *   \page            new page

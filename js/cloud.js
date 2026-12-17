@@ -138,7 +138,7 @@
       case 'syncing':
         return 'Syncing…';
       case 'error':
-        return `Sync failed: ${status.msg} Your work is safe in this browser; Steelbinder will retry.`;
+        return `Sync failed: ${status.msg} Your work is safe in this browser; Steel Brewery will retry.`;
       case 'offline':
         return 'Offline. Changes are saved in this browser and will sync when you’re back online.';
       default:
@@ -230,7 +230,7 @@
       }
       return true;
     } catch (e) {
-      console.warn('[Steelbinder sync]', e);
+      console.warn('[Steel Brewery sync]', e);
       if (user && user.id === forUser) setStatus('error', errText(e));
       return false;
     } finally {
