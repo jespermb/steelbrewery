@@ -62,7 +62,7 @@ The script also writes `srd/heroes/js/*.js`, which wrap each chapter so the refe
 Steelbinder works with no account. To let people sign in and sync their documents, connect it to a free [Supabase](https://supabase.com) project:
 
 1. **Create a project** at supabase.com.
-2. **Create the table.** Open *SQL Editor → New query*, paste in `supabase/schema.sql`, and click *Run*. This creates a `documents` table with row-level security, so each user can only read and write their own documents.
+2. **Create the table.** The Cloudflare build does this for you (see *Deploying* below). To do it by hand, open *SQL Editor → New query*, paste in `supabase/migrations/20261209000000_documents.sql`, and click *Run*. This creates a `documents` table with row-level security, so each user can only read and write their own documents.
 3. **Add your keys.** In *Project Settings → API*, copy the *Project URL* and the *anon public* key into `js/config.js`. The anon key is meant to be public.
 4. **Turn on email codes.** Go to *Authentication → Emails → Templates → Magic Link*. Replace the link with the code, for example:
    ```html
@@ -86,6 +86,22 @@ How sync behaves:
 - *Sign out* keeps your documents in that browser. *Sign out and remove documents from this browser* syncs first, then clears them, which is useful on a shared computer.
 - The untouched example document is never uploaded.
 
+## Deploying
+
+Deploy with Cloudflare Pages connected to the GitHub repository:
+
+1. In the Cloudflare dashboard, go to *Workers & Pages → Create → Pages → Connect to Git* and pick the repository.
+2. Build settings:
+   - **Production branch:** `main`
+   - **Build command:** `bash tools/cloudflare-build.sh`
+   - **Build output directory:** `_site`
+3. **Database (optional).** Under *Settings → Variables and Secrets*, add a secret `SUPABASE_DB_URL` for the Production environment. Use the **Session pooler** connection string from *Supabase → Connect*. If the password contains special characters, URL-encode them.
+4. If you use sign-in, add the site address (for example `https://steelbinder.pages.dev`) in Supabase under *Authentication → URL Configuration*, as the *Site URL* and a *Redirect URL*.
+
+On every push to `main`, the build script applies any new files in `supabase/migrations/` (`supabase db push`), then publishes only the site files. If a migration fails, the deploy fails and the live site stays as it was. Other branches get preview deployments and never touch the database. Without `SUPABASE_DB_URL` the migration step is skipped.
+
+To change the database, add a new file such as `supabase/migrations/20270115120000_add_tags.sql` (the timestamp sets the order). Never edit a migration that has already been applied: it won't run again.
+
 ## Files
 
 | Path | Purpose |
@@ -95,7 +111,8 @@ How sync behaves:
 | `js/export.js` | Draw Steel Codex exports (journal Markdown, monster importer text) |
 | `js/config.js` | Supabase URL and anon key (empty = offline only) |
 | `js/cloud.js` | Sign-in (email code, Discord) and document sync |
-| `supabase/schema.sql` | Database table and security rules for sync |
+| `supabase/migrations/` | Database migrations for sync (table and security rules) |
+| `tools/cloudflare-build.sh` | Cloudflare Pages build: runs migrations, then collects the site files |
 | `js/app.js` | Editor, preview, storage, dialogs |
 | `js/snippets.js` | Toolbar snippet menus |
 | `js/sample.js` | Example document shown on first launch |

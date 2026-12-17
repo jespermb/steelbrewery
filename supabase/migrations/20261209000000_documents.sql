@@ -1,5 +1,6 @@
--- Steelbinder cloud sync schema.
--- Run once in the Supabase dashboard: SQL Editor → New query → paste → Run.
+-- Steelbinder cloud sync: documents table.
+-- Applied on deploy by tools/cloudflare-build.sh (supabase db push). To set up by hand instead,
+-- paste this file into the Supabase SQL Editor and run it. It is safe to run twice.
 
 create table if not exists public.documents (
   user_id uuid not null default auth.uid() references auth.users (id) on delete cascade,
