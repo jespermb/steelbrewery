@@ -527,39 +527,39 @@ Whenever you or an adjacent creature takes damage from a strike, you can use a t
 
 You have the following signature ability.
 
-###### Draconian Pride
-
-*You let loose a mighty roar to shake your foes' spirits.*
-
-| **Area, Magic** |               **Main action** |
-| --------------- | ----------------------------: |
-| **📏 1 burst**  | **🎯 Each enemy in the area** |
-
-**Power Roll + Might or Presence:**
-
-- **≤11:** 2 damage
-- **12-16:** 5 damage; push 1
-- **17+:** 7 damage; push 2
+> ###### Draconian Pride
+>
+> *You let loose a mighty roar to shake your foes' spirits.*
+>
+> | **Area, Magic** |               **Main action** |
+> | --------------- | ----------------------------: |
+> | **📏 1 burst**  | **🎯 Each enemy in the area** |
+>
+> **Power Roll + Might or Presence:**
+>
+> - **≤11:** 2 damage
+> - **12-16:** 5 damage; push 1
+> - **17+:** 7 damage; push 2
 
 ##### Dragon Breath (2 Points)
 
 You have the following signature ability.
 
-###### Dragon Breath
-
-*A furious exhalation of energy washes over your foes.*
-
-| **Area, Magic**        |               **Main action** |
-| ---------------------- | ----------------------------: |
-| **📏 3 cube within 1** | **🎯 Each enemy in the area** |
-
-**Power Roll + Might or Presence:**
-
-- **≤11:** 2 damage
-- **12-16:** 4 damage
-- **17+:** 6 damage
-
-**Effect:** You choose the ability's damage type from acid, cold, corruption, fire, lightning, or poison.
+> ###### Dragon Breath
+>
+> *A furious exhalation of energy washes over your foes.*
+>
+> | **Area, Magic**        |               **Main action** |
+> | ---------------------- | ----------------------------: |
+> | **📏 3 cube within 1** | **🎯 Each enemy in the area** |
+>
+> **Power Roll + Might or Presence:**
+>
+> - **≤11:** 2 damage
+> - **12-16:** 4 damage
+> - **17+:** 6 damage
+>
+> **Effect:** You choose the ability's damage type from acid, cold, corruption, fire, lightning, or poison.
 
 ##### Prismatic Scales (1 Point)
 
@@ -839,19 +839,19 @@ You have speed 6.
 
 You have the following signature ability. Signature abilities can be used at will.
 
-###### The Wode Defends
-
-*Thorny vines erupt from every surface and attempt to bind your foe.*
-
-| **Magic, Ranged, Strike** |     **Main action** |
-| ------------------------- | ------------------: |
-| **📏 Ranged 10**          | **🎯 One creature** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 2 + M or A damage; A < WEAK, slowed (save ends)
-- **12-16:** 3 + M or A damage; A < AVERAGE, slowed (save ends)
-- **17+:** 5 + M or A damage; A < STRONG, restrained (save ends)
+> ###### The Wode Defends
+>
+> *Thorny vines erupt from every surface and attempt to bind your foe.*
+>
+> | **Magic, Ranged, Strike** |     **Main action** |
+> | ------------------------- | ------------------: |
+> | **📏 Ranged 10**          | **🎯 One creature** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 2 + M or A damage; A < WEAK, slowed (save ends)
+> - **12-16:** 3 + M or A damage; A < AVERAGE, slowed (save ends)
+> - **17+:** 5 + M or A damage; A < STRONG, restrained (save ends)
 
 ## High Elf
 
@@ -1583,17 +1583,17 @@ Polder heroes have access to the following traits.
 
 You have the following ability.
 
-###### Shadowmeld
-
-*You become an actual shadow.*
-
-| **Magic**   | **Maneuver** |
-| ----------- | -----------: |
-| **📏 Self** |  **🎯 Self** |
-
-**Effect:** You flatten yourself into a shadow against a wall or floor you are touching, and become hidden from any creature you have cover or concealment from or who isn't observing you. While in shadow form, you have full awareness of your surroundings, and strikes made against you and tests made to search for you take a bane. You can't move or be force moved, and you can't take main actions or maneuvers except to exit this form or to direct creatures under your control, such as one you summon using an ability. Any ability or effect that targets more than 1 square affects you in this form only if it explicitly affects the surface you are flattened against. You can exit this form as a maneuver.
-
-If the surface you are flattened against is destroyed, this ability ends and you take 1d6 damage that can't be reduced in any way.
+> ###### Shadowmeld
+>
+> *You become an actual shadow.*
+>
+> | **Magic**   | **Maneuver** |
+> | ----------- | -----------: |
+> | **📏 Self** |  **🎯 Self** |
+>
+> **Effect:** You flatten yourself into a shadow against a wall or floor you are touching, and become hidden from any creature you have cover or concealment from or who isn't observing you. While in shadow form, you have full awareness of your surroundings, and strikes made against you and tests made to search for you take a bane. You can't move or be force moved, and you can't take main actions or maneuvers except to exit this form or to direct creatures under your control, such as one you summon using an ability. Any ability or effect that targets more than 1 square affects you in this form only if it explicitly affects the surface you are flattened against. You can exit this form as a maneuver.
+>
+> If the surface you are flattened against is destroyed, this ability ends and you take 1d6 damage that can't be reduced in any way.
 
 #### Signature Trait: Small!
 
@@ -1733,21 +1733,21 @@ You always know the direction to the exact location of a creature who bears one 
 
 Additionally, you have the following signature ability. Signature abilities can be used at will.
 
-###### Detonate Sigil
-
-*A magic sigil you placed on a creature explodes with energy.*
-
-| **Magic, Ranged, Strike** |                        **Main action** |
-| ------------------------- | -------------------------------------: |
-| **📏 Ranged 10**          | **🎯 One creature bearing your sigil** |
-
-**Power Roll + Reason, Intuition, or Presence:**
-
-- **≤11:** 3 + R, I, or P damage; slide 1
-- **12-16:** 5 + R, I, or P damage; slide 2
-- **17+:** 7 + R, I, or P damage; slide 3
-
-**Effect:** The sigil disappears from the creature.
+> ###### Detonate Sigil
+>
+> *A magic sigil you placed on a creature explodes with energy.*
+>
+> | **Magic, Ranged, Strike** |                        **Main action** |
+> | ------------------------- | -------------------------------------: |
+> | **📏 Ranged 10**          | **🎯 One creature bearing your sigil** |
+>
+> **Power Roll + Reason, Intuition, or Presence:**
+>
+> - **≤11:** 3 + R, I, or P damage; slide 1
+> - **12-16:** 5 + R, I, or P damage; slide 2
+> - **17+:** 7 + R, I, or P damage; slide 3
+>
+> **Effect:** The sigil disappears from the creature.
 
 ## Time Raider
 
@@ -1875,43 +1875,43 @@ Your multiple arms let you take on multiple tasks at the same time. Whenever you
 
 Choose one signature ability from the following options. Signature abilities can be used at will.
 
-###### Concussive Slam
+> ###### Concussive Slam
+>
+> *You slam an invisible force down upon the target.*
+>
+> | **Psionic, Ranged, Strike** | Main action                   |
+> | --------------------------- | ----------------------------- |
+> | **📏 Ranged 10**            | **🎯 One creature or object** |
+>
+> **Power Roll + Reason, Intuition, or Presence:**
+>
+> - **≤11:** 2 + R, I, or P damage;
+> - **12-16:** 5 + R, I, or P damage; push 1
+> - **17+:** 7 + R, I, or P damage; push 2; M < STRONG, prone
 
-*You slam an invisible force down upon the target.*
+> ###### Psionic Bolt
+>
+> *You shoot forth a purple beam of psychic force that moves your target.*
+>
+> | **Psionic, Ranged, Strike** | Main action                   |
+> | --------------------------- | ----------------------------- |
+> | **📏 Ranged 10**            | **🎯 One creature or object** |
+>
+> **Power Roll + Reason, Intuition, or Presence:**
+>
+> - **≤11:** 2 + R, I, or P psychic damage; slide 1
+> - **12-16:** 5 + R, I, or P psychic damage; slide 2
+> - **17+:** 7 + R, I, or P psychic damage; slide 3
 
-| **Psionic, Ranged, Strike** | Main action                   |
-| --------------------------- | ----------------------------- |
-| **📏 Ranged 10**            | **🎯 One creature or object** |
-
-**Power Roll + Reason, Intuition, or Presence:**
-
-- **≤11:** 2 + R, I, or P damage;
-- **12-16:** 5 + R, I, or P damage; push 1
-- **17+:** 7 + R, I, or P damage; push 2; M < STRONG, prone
-
-###### Psionic Bolt
-
-*You shoot forth a purple beam of psychic force that moves your target.*
-
-| **Psionic, Ranged, Strike** | Main action                   |
-| --------------------------- | ----------------------------- |
-| **📏 Ranged 10**            | **🎯 One creature or object** |
-
-**Power Roll + Reason, Intuition, or Presence:**
-
-- **≤11:** 2 + R, I, or P psychic damage; slide 1
-- **12-16:** 5 + R, I, or P psychic damage; slide 2
-- **17+:** 7 + R, I, or P psychic damage; slide 3
-
-###### Minor Acceleration
-
-*You fill yourself or an ally with a burst of speed.*
-
-| **Psionic, Melee** | Maneuver                |
-| ------------------ | ----------------------- |
-| **📏 Melee 1**     | **🎯 Self or one ally** |
-
-**Effect:** The target gains a bonus to speed equal to your Reason, Intuition, or Presence score (your choice) until the start of your next turn.
+> ###### Minor Acceleration
+>
+> *You fill yourself or an ally with a burst of speed.*
+>
+> | **Psionic, Melee** | Maneuver                |
+> | ------------------ | ----------------------- |
+> | **📏 Melee 1**     | **🎯 Self or one ally** |
+>
+> **Effect:** The target gains a bonus to speed equal to your Reason, Intuition, or Presence score (your choice) until the start of your next turn.
 
 ##### Unstoppable Mind (2 Points)
 

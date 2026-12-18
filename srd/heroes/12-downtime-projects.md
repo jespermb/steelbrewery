@@ -137,14 +137,6 @@ When the project is completed, you have an airship. You and any creatures you de
 
 An airship is an object (giving it damage immunity all to poison and psychic damage) and can take 200 damage before it is destroyed. If the damage the ship takes is not too severe (as the Director determines), as long as you have access to materials that can repair the ship, you can restore it back to its original condition as a respite activity.
 
-###### Build or Repair Road Renown Table
-
-| Length              | Renown Earned |
-| ------------------- | ------------- |
-| 50 miles or less    | 1             |
-| 51-100 miles        | 2             |
-| More than 100 miles | 3             |
-
 #### Build or Repair Road
 
 **Item Prerequisite:** Three writs of approval, from an engineers' guild, a masons' guild, and a guards' guild
@@ -162,6 +154,14 @@ The number of project points required to complete work on the road equals 10 x t
 When you complete the project, you earn Renown among people in the area where the road is built, depending on the length of the road.
 
 Time spent traveling between locations on the road is cut in half. Access to resources and knowledge is improved in locations along the road, giving you and your allies an edge on project rolls to discover lore while you are in those areas.
+
+###### Build or Repair Road Renown Table
+
+| Length              | Renown Earned |
+| ------------------- | ------------- |
+| 50 miles or less    | 1             |
+| 51-100 miles        | 2             |
+| More than 100 miles | 3             |
 
 ###### Build or Repair Roads Events Table
 
@@ -348,19 +348,19 @@ You can use an absorbed ability as if you knew it, making power rolls for the ab
 
 **Dragon Soul II:** While you are winded, your head transforms into a dragon's head and you have the following ability.
 
-###### Dragon's Fire
-
-*You open your maw and unleash hell.*
-
-| **Area, Magic**            |               **Main action** |
-| -------------------------- | ----------------------------: |
-| **📏 5 x 1 line within 1** | **🎯 Each enemy in the area** |
-
-**Power Roll + Your Highest Characteristic Score:**
-
-- **≤11:** 5 fire damage
-- **12-16:** 8 fire damage
-- **17+:** 11 fire damage
+> ###### Dragon's Fire
+>
+> *You open your maw and unleash hell.*
+>
+> | **Area, Magic**            |               **Main action** |
+> | -------------------------- | ----------------------------: |
+> | **📏 5 x 1 line within 1** | **🎯 Each enemy in the area** |
+>
+> **Power Roll + Your Highest Characteristic Score:**
+>
+> - **≤11:** 5 fire damage
+> - **12-16:** 8 fire damage
+> - **17+:** 11 fire damage
 
 **Invulnerable:** When an ability roll made against you obtains a tier 1 outcome, you can ignore its damage and effects.
 

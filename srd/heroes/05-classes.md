@@ -6320,19 +6320,19 @@ Your primordial damage type is cold.
 
 ##### Signature Ability
 
-###### Bear Claws
-
-*Attacks with your sharp and deadly claws grab the weak.*
-
-| **Melee, Strike, Weapon** |               **Main action** |
-| ------------------------- | ----------------------------: |
-| **📏 Melee 1**            | **🎯 One creature or object** |
-
-**Power Roll + Might:**
-
-- **≤11:** 2 + M damage; M < WEAK, grabbed
-- **12-16:** 5 + M damage; M < AVERAGE, grabbed
-- **17+:** 11 + M damage; M < STRONG, grabbed
+> ###### Bear Claws
+>
+> *Attacks with your sharp and deadly claws grab the weak.*
+>
+> | **Melee, Strike, Weapon** |               **Main action** |
+> | ------------------------- | ----------------------------: |
+> | **📏 Melee 1**            | **🎯 One creature or object** |
+>
+> **Power Roll + Might:**
+>
+> - **≤11:** 2 + M damage; M < WEAK, grabbed
+> - **12-16:** 5 + M damage; M < AVERAGE, grabbed
+> - **17+:** 11 + M damage; M < STRONG, grabbed
 
 ##### Growing Ferocity
 
@@ -6378,21 +6378,21 @@ Your primordial damage type is fire.
 
 ##### Signature Ability
 
-###### Wing Buffet
-
-*Foes who try to close in around you do so at their peril.*
-
-| **Area, Melee, Weapon** |               **Main action** |
-| ----------------------- | ----------------------------: |
-| **📏 1 burst**          | **🎯 Each enemy in the area** |
-
-**Power Roll + Agility:**
-
-- **≤11:** 3 damage
-- **12-16:** 6 damage
-- **17+:** 8 damage
-
-**Effect:** You can shift up to 2 squares before or after making the power roll.
+> ###### Wing Buffet
+>
+> *Foes who try to close in around you do so at their peril.*
+>
+> | **Area, Melee, Weapon** |               **Main action** |
+> | ----------------------- | ----------------------------: |
+> | **📏 1 burst**          | **🎯 Each enemy in the area** |
+>
+> **Power Roll + Agility:**
+>
+> - **≤11:** 3 damage
+> - **12-16:** 6 damage
+> - **17+:** 8 damage
+>
+> **Effect:** You can shift up to 2 squares before or after making the power roll.
 
 ##### Growing Ferocity
 
@@ -6438,21 +6438,21 @@ Your primordial damage type is corruption.
 
 ##### Signature Ability
 
-###### Driving Pounce
-
-*Your enemies try in vain to fall back from your pouncing attack.*
-
-| **Melee, Strike, Weapon** |               **Main action** |
-| ------------------------- | ----------------------------: |
-| **📏 Melee 1**            | **🎯 One creature or object** |
-
-**Power Roll + Agility:**
-
-- **≤11:** 4 + A damage
-- **12-16:** 7 + A damage; push 1
-- **17+:** 9 + A damage; push 2
-
-**Effect:** You can shift up to the same number of squares that you pushed the target.
+> ###### Driving Pounce
+>
+> *Your enemies try in vain to fall back from your pouncing attack.*
+>
+> | **Melee, Strike, Weapon** |               **Main action** |
+> | ------------------------- | ----------------------------: |
+> | **📏 Melee 1**            | **🎯 One creature or object** |
+>
+> **Power Roll + Agility:**
+>
+> - **≤11:** 4 + A damage
+> - **12-16:** 7 + A damage; push 1
+> - **17+:** 9 + A damage; push 2
+>
+> **Effect:** You can shift up to the same number of squares that you pushed the target.
 
 ##### Growing Ferocity
 
@@ -6498,19 +6498,19 @@ Your primordial damage type is lightning.
 
 ##### Signature Ability
 
-###### Unbalancing Attack
-
-*A wild assault forces your foe onto their back.*
-
-| **Melee, Strike, Weapon** |               **Main action** |
-| ------------------------- | ----------------------------: |
-| **📏 Melee 1**            | **🎯 One creature or object** |
-
-**Power Roll + Might:**
-
-- **≤11:** 4 + M damage; A < WEAK, prone
-- **12-16:** 7 + M damage; A < AVERAGE, prone
-- **17+:** 9 + M damage; A < STRONG, prone
+> ###### Unbalancing Attack
+>
+> *A wild assault forces your foe onto their back.*
+>
+> | **Melee, Strike, Weapon** |               **Main action** |
+> | ------------------------- | ----------------------------: |
+> | **📏 Melee 1**            | **🎯 One creature or object** |
+>
+> **Power Roll + Might:**
+>
+> - **≤11:** 4 + M damage; A < WEAK, prone
+> - **12-16:** 7 + M damage; A < AVERAGE, prone
+> - **17+:** 9 + M damage; A < STRONG, prone
 
 ##### Growing Ferocity
 
@@ -10058,7 +10058,7 @@ Additionally, whenever an ally uses a heroic ability that targets one or more cr
 
 ## Talent
 
-Arare few people are born with the potential to harness psionic power, but only those who experience an awakening, a significant event that activates a talent's abilities, can tap into the mind's full potential. You are one of those people—a master of psionics and a source of incredible power created through sheer force of will. You can move and change matter, time, gravity, the laws of physics, or another creature's mind.
+A rare few people are born with the potential to harness psionic power, but only those who experience an awakening, a significant event that activates a talent's abilities, can tap into the mind's full potential. You are one of those people—a master of psionics and a source of incredible power created through sheer force of will. You can move and change matter, time, gravity, the laws of physics, or another creature's mind.
 
 **As a talent, you are limited only by the strength of your mind. But the ability to wield multiple powers at once and change reality at will involves a gamble. Every manifestation has a chance of harming you, and talents who use too much power too quickly pay a deadly price.**
 
@@ -10096,7 +10096,7 @@ Arare few people are born with the potential to harness psionic power, but only 
 | 1st   | Talent Tradition, Clarity and Strain, Mind Spike, Psionic Augmentation, Talent Ward, Telepathic Speech, Tradition Features, Talent Abilities | Two signature, 3, 5           | -                   |
 | 2nd   | Perk, Tradition Feature, Tradition Ability                                                                                                   | Two signature, 3, 5           | 5                   |
 | 3rd   | Scan, 7-Clarity Ability                                                                                                                      | Two signature, 3, 5, 7        | 5                   |
-| 4th   | Characteristic Increase, Mind Projection, Mind Recovery, Perk, Skill Suspensor Field                                                         | Two signature, 3, 5, 7        | 5                   |
+| 4th   | Characteristic Increase, Mind Projection, Mind Recovery, Perk, Skill, Suspensor Field                                                         | Two signature, 3, 5, 7        | 5                   |
 | 5th   | Tradition Feature, 9-Clarity Ability                                                                                                         | Two signature, 3, 5, 7, 9     | 5                   |
 | 6th   | Perk, Psi Boost, Tradition Ability                                                                                                           | Two signature, 3, 5, 7, 9     | 5, 9                |
 | 7th   | Ancestral Memory, Cascading Strain, Characteristic Increase, Lucid Mind, Skill                                                               | Two signature, 3, 5, 7, 9     | 5, 9                |
@@ -11012,7 +11012,7 @@ You gain one interpersonal, lore, or supernatural perk of your choice.
 
 #### Psi Boost
 
-Whenever you use an ability that is a main action or a maneuver with the Psionic keyword, you can spend additional discipline to apply a psi boost to it and enhance its effects. A psi boost's effects only last until the end of the turn which the ability is first used. You can apply multiple psi boosts to an ability, but only one instance of each specific boost. You can use the following psi boosts.
+Whenever you use an ability that is a main action or a maneuver with the Psionic keyword, you can spend additional clarity to apply a psi boost to it and enhance its effects. A psi boost's effects only last until the end of the turn which the ability is first used. You can apply multiple psi boosts to an ability, but only one instance of each specific boost. You can use the following psi boosts.
 
 ##### Dynamic Power (1 Clarity)
 
@@ -11101,7 +11101,7 @@ Choose one of the following abilities.
 >
 > | **Area, Psionic, Ranged, Telekinesis** |                             **Main action** |
 > | -------------------------------------- | ------------------------------------------: |
-> | **📏 4 cube within 10**                | **🎯 Each creature and object in the area** |
+> | **📏 4 cube within 10**                | **🎯 Each enemy and object in the area** |
 >
 > **Power Roll + Reason:**
 >
@@ -11520,8 +11520,6 @@ The whole world's a stage, and everyone on it, an actor. No one knows this bette
 
 "History is a tale. Each of us is just a story we tell ourselves. Change the story, and you change the world." **Jackson Bootblack**
 
-There is no visible text in the image provided. The image appears to show a decorative or scalloped edge pattern, but contains no recognizable letters, words, or symbols.
-
 ### Basics
 
 **Starting Characteristics:** You start with an Agility of 2 and a Presence of 2, and you can choose one of the following arrays for your other characteristic scores:
@@ -11554,7 +11552,7 @@ There is no visible text in the image provided. The image appears to show a deco
 | 4th   | Characteristic Increase, Melodrama, Perk, Skill, Zeitgeist                                                                      | Signature, 3, 5, 7        | 5                   |
 | 5th   | Class Act Feature, 9-Drama Ability                                                                                              | Signature, 3, 5, 7, 9     | 5                   |
 | 6th   | Perk, Spotlight, Class Act Ability                                                                                              | Signature, 3, 5, 7, 9     | 5, 9                |
-| 7th   | Characteristic Increase, A Muse's Muse, Equal Billing, Skill                                                                    | Signature, 5, 7, 9        | 5, 9                |
+| 7th   | Characteristic Increase, A Muse's Muse, Equal Billing, Skill                                                                    | Signature, 3, 5, 7, 9     | 5, 9                |
 | 8th   | Perk, Class Act Feature, 11-Drama Ability                                                                                       | Signature, 3, 5, 7, 9, 11 | 5, 9, 11            |
 | 9th   | Roar of the Crowd, Class Act Ability                                                                                            | Signature, 3, 5, 7, 9, 11 | 5, 9, 11            |
 | 10th  | Applause, Characteristic Increase, Dramaturgy, Greatest of All Time, Perk, Skill                                                | Signature, 3, 5, 7, 9, 11 | 5, 9, 11            |

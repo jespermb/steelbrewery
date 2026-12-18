@@ -55,6 +55,12 @@ git clone --depth 1 https://github.com/SteelCompendium/data-rules-md.git /tmp/da
 python3 tools/build-srd.py /tmp/data-rules-md
 ```
 
+While building, the script:
+
+- applies the corrections listed in `FIXES` in `tools/build-srd.py`: typos, two tables that the PDF conversion put under the wrong heading, a wrong resource name in the talent's psi boost rules, and similar. Each one must match the source exactly once, so the build stops with a message if a source update makes one obsolete. `data-rules-md` is frozen (its successor is `data-unified`), so these corrections won't arrive upstream.
+- puts every ability in a `> ` quote, as the Classes chapter already does, so all abilities show as cards and embed as `:::ability` blocks.
+- turns the PDF's page links into links to the right chapter and heading, using the page numbers to choose when a name appears in several chapters.
+
 The script also writes `srd/heroes/js/*.js`, which wrap each chapter so the reference works when opened straight from disk. It never loads the whole book at once: chapters load as you open them, and search loads the rest the first time you search.
 
 ## Accounts and cloud sync (optional)

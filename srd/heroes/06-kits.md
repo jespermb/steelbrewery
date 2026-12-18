@@ -176,21 +176,21 @@ You wear no armor and wield a bow.
 
 ##### Signature Ability
 
-###### Exploding Arrow
-
-*Your ammunition explodes with magical energy.*
-
-| **Magic, Ranged, Strike, Weapon** |               **Main action** |
-| --------------------------------- | ----------------------------: |
-| **📏 Ranged 15**                  | **🎯 One creature or object** |
-
-**Power Roll + Agility, Reason, Intuition, or Presence:**
-
-- **≤11:** 5 + A, R, I, or P fire damage
-- **12-16:** 7 + A, R, I, or P fire damage
-- **17+:** 10 + A, R, I, or P fire damage
-
-**Effect:** One creature or object of your choice within 2 squares of the target takes fire damage equal to the characteristic score used for this ability's power roll.
+> ###### Exploding Arrow
+>
+> *Your ammunition explodes with magical energy.*
+>
+> | **Magic, Ranged, Strike, Weapon** |               **Main action** |
+> | --------------------------------- | ----------------------------: |
+> | **📏 Ranged 15**                  | **🎯 One creature or object** |
+>
+> **Power Roll + Agility, Reason, Intuition, or Presence:**
+>
+> - **≤11:** 5 + A, R, I, or P fire damage
+> - **12-16:** 7 + A, R, I, or P fire damage
+> - **17+:** 10 + A, R, I, or P fire damage
+>
+> **Effect:** One creature or object of your choice within 2 squares of the target takes fire damage equal to the characteristic score used for this ability's power roll.
 
 #### Battlemind
 
@@ -212,21 +212,21 @@ You wear light armor and wield a medium weapon.
 
 ##### Signature Ability
 
-###### Unmooring
-
-*Your weapon unleashes psionic energy that reduces your target's weight.*
-
-| **Melee, Psionic, Strike, Weapon** |     **Main action** |
-| ---------------------------------- | ------------------: |
-| **📏 Melee 1**                     | **🎯 One creature** |
-
-**Power Roll + Might, Reason, Intuition, or Presence:**
-
-- **≤11:** 5 + M, R, I, or P damage
-- **12-16:** 8 + M, R, I, or P damage
-- **17+:** 11 + M, R, I, or P damage
-
-**Effect:** Until the end of the target's next turn, any forced movement that affects the target has its distance increased by 2.
+> ###### Unmooring
+>
+> *Your weapon unleashes psionic energy that reduces your target's weight.*
+>
+> | **Melee, Psionic, Strike, Weapon** |     **Main action** |
+> | ---------------------------------- | ------------------: |
+> | **📏 Melee 1**                     | **🎯 One creature** |
+>
+> **Power Roll + Might, Reason, Intuition, or Presence:**
+>
+> - **≤11:** 5 + M, R, I, or P damage
+> - **12-16:** 8 + M, R, I, or P damage
+> - **17+:** 11 + M, R, I, or P damage
+>
+> **Effect:** Until the end of the target's next turn, any forced movement that affects the target has its distance increased by 2.
 
 #### Cloak and Dagger
 
@@ -252,19 +252,19 @@ You wear light armor and wield one or two light weapons.
 
 ##### Signature Ability
 
-###### Fade
-
-*A stab, and a few quick, careful steps back.*
-
-| **Melee, Ranged, Strike, Weapon** |     **Main action** |
-| --------------------------------- | ------------------: |
-| **📏 Melee 1 or ranged 10**       | **🎯 One creature** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 3 + M or A damage; you can shift 1 square
-- **12-16:** 6 + M or A damage; you can shift up to 2 squares
-- **17+:** 8 + M or A damage; you can shift up to 3 squares
+> ###### Fade
+>
+> *A stab, and a few quick, careful steps back.*
+>
+> | **Melee, Ranged, Strike, Weapon** |     **Main action** |
+> | --------------------------------- | ------------------: |
+> | **📏 Melee 1 or ranged 10**       | **🎯 One creature** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 3 + M or A damage; you can shift 1 square
+> - **12-16:** 6 + M or A damage; you can shift up to 2 squares
+> - **17+:** 8 + M or A damage; you can shift up to 3 squares
 
 #### Dual Wielder
 
@@ -286,21 +286,21 @@ You wear medium armor and wield a light weapon and a medium weapon.
 
 ##### Signature Ability
 
-###### Double Strike
-
-*Why strike once when you could do it twice?*
-
-| **Melee, Strike, Weapon** |                 **Main action** |
-| ------------------------- | ------------------------------: |
-| **📏 Melee 1**            | **🎯 Two creatures or objects** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 4 damage
-- **12-16:** 6 damage
-- **17+:** 8 damage
-
-**Effect:** If you use this ability on your turn, you can use it against one target, then use your maneuver and your move action for that turn before using the ability against a second target. You still use the same power roll for both targets.
+> ###### Double Strike
+>
+> *Why strike once when you could do it twice?*
+>
+> | **Melee, Strike, Weapon** |                 **Main action** |
+> | ------------------------- | ------------------------------: |
+> | **📏 Melee 1**            | **🎯 Two creatures or objects** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 4 damage
+> - **12-16:** 6 damage
+> - **17+:** 8 damage
+>
+> **Effect:** If you use this ability on your turn, you can use it against one target, then use your maneuver and your move action for that turn before using the ability against a second target. You still use the same power roll for both targets.
 
 #### Guisarmier
 
@@ -322,19 +322,19 @@ You wear medium armor and wield a polearm.
 
 ##### Signature Ability
 
-###### Forward Thrust, Backward Smash
-
-*In your hands, the haft is as good as the head.*
-
-| **Melee, Strike, Weapon** |                 **Main action** |
-| ------------------------- | ------------------------------: |
-| **📏 Melee 2**            | **🎯 Two creatures or objects** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 4 damage
-- **12-16:** 7 damage
-- **17+:** 9 damage
+> ###### Forward Thrust, Backward Smash
+>
+> *In your hands, the haft is as good as the head.*
+>
+> | **Melee, Strike, Weapon** |                 **Main action** |
+> | ------------------------- | ------------------------------: |
+> | **📏 Melee 2**            | **🎯 Two creatures or objects** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 4 damage
+> - **12-16:** 7 damage
+> - **17+:** 9 damage
 
 #### Martial Artist
 
@@ -356,21 +356,21 @@ You wear no armor and wield only your unarmed strikes.
 
 ##### Signature Ability
 
-###### Battle Grace
-
-*You feint to move your enemies into perfect position.*
-
-| **Melee, Strike, Weapon** |     **Main action** |
-| ------------------------- | ------------------: |
-| **📏 Melee 1**            | **🎯 One creature** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 5 + M or A damage
-- **12-16:** 8 + M or A damage; you can swap places with the target
-- **17+:** 11 + M or A damage; you can swap places with the target
-
-**Effect:** If you obtain a tier 2 or tier 3 outcome and can't swap places with the target because one or both of you is too big to fit into the swapped space, you both remain in your original spaces and the target takes 1 extra damage.
+> ###### Battle Grace
+>
+> *You feint to move your enemies into perfect position.*
+>
+> | **Melee, Strike, Weapon** |     **Main action** |
+> | ------------------------- | ------------------: |
+> | **📏 Melee 1**            | **🎯 One creature** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 5 + M or A damage
+> - **12-16:** 8 + M or A damage; you can swap places with the target
+> - **17+:** 11 + M or A damage; you can swap places with the target
+>
+> **Effect:** If you obtain a tier 2 or tier 3 outcome and can't swap places with the target because one or both of you is too big to fit into the swapped space, you both remain in your original spaces and the target takes 1 extra damage.
 
 #### Mountain
 
@@ -390,21 +390,21 @@ You wear heavy armor and wield a heavy weapon.
 
 ##### Signature Ability
 
-###### Pain for Pain
-
-*An enemy who tagged you will pay for that.*
-
-| **Melee, Strike, Weapon** |     **Main action** |
-| ------------------------- | ------------------: |
-| **📏 Melee 1**            | **🎯 One creature** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 3 + M or A damage
-- **12-16:** 5 + M or A damage
-- **17+:** 13 + M or A damage
-
-**Effect:** If the target dealt damage to you since the end of your last turn, this strike deals additional damage equal to your Might or Agility score (your choice).
+> ###### Pain for Pain
+>
+> *An enemy who tagged you will pay for that.*
+>
+> | **Melee, Strike, Weapon** |     **Main action** |
+> | ------------------------- | ------------------: |
+> | **📏 Melee 1**            | **🎯 One creature** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 3 + M or A damage
+> - **12-16:** 5 + M or A damage
+> - **17+:** 13 + M or A damage
+>
+> **Effect:** If the target dealt damage to you since the end of your last turn, this strike deals additional damage equal to your Might or Agility score (your choice).
 
 #### Panther
 
@@ -426,21 +426,21 @@ You wear no armor and wield a heavy weapon.
 
 ##### Signature Ability
 
-###### Devastating Rush
-
-*The faster you move, the harder you hit.*
-
-| **Melee, Strike, Weapon** |               **Main action** |
-| ------------------------- | ----------------------------: |
-| **📏 Melee 1**            | **🎯 One creature or object** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 3 + M or A damage
-- **12-16:** 6 + M or A damage
-- **17+:** 13 + M or A damage
-
-**Effect:** You can move up to 3 squares straight toward the target before this strike, which deals extra damage equal to the number of squares you move this way.
+> ###### Devastating Rush
+>
+> *The faster you move, the harder you hit.*
+>
+> | **Melee, Strike, Weapon** |               **Main action** |
+> | ------------------------- | ----------------------------: |
+> | **📏 Melee 1**            | **🎯 One creature or object** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 3 + M or A damage
+> - **12-16:** 6 + M or A damage
+> - **17+:** 13 + M or A damage
+>
+> **Effect:** You can move up to 3 squares straight toward the target before this strike, which deals extra damage equal to the number of squares you move this way.
 
 #### Pugilist
 
@@ -462,21 +462,21 @@ You wear no armor and wield only your unarmed strikes.
 
 ##### Signature Ability
 
-###### Let's Dance
-
-*Keeping your enemies stumbling around the battlefield is second nature to you.*
-
-| **Melee, Strike, Weapon** |     **Main action** |
-| ------------------------- | ------------------: |
-| **📏 Melee 1**            | **🎯 One creature** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 3 + M or A damage
-- **12-16:** 6 + M or A damage; slide 1
-- **17+:** 8 + M or A damage; slide 2
-
-**Effect:** You can shift into any square the target leaves after you slide them.
+> ###### Let's Dance
+>
+> *Keeping your enemies stumbling around the battlefield is second nature to you.*
+>
+> | **Melee, Strike, Weapon** |     **Main action** |
+> | ------------------------- | ------------------: |
+> | **📏 Melee 1**            | **🎯 One creature** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 3 + M or A damage
+> - **12-16:** 6 + M or A damage; slide 1
+> - **17+:** 8 + M or A damage; slide 2
+>
+> **Effect:** You can shift into any square the target leaves after you slide them.
 
 #### Raider
 
@@ -502,21 +502,21 @@ You wear light armor and wield a shield and a light weapon.
 
 ##### Signature Ability
 
-###### Raider's Awe
-
-*You execute a brutal strike that leaves your foe reeling. (Previously known as "Shock and Awe")*
-
-| **Melee, Ranged, Strike, Weapon** |     **Main action** |
-| --------------------------------- | ------------------: |
-| **📏 Melee 1 or ranged 10**       | **🎯 One creature** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 3 + M or A damage
-- **12-16:** 6 + M or A damage
-- **17+:** 8 + M or A damage
-
-**Effect:** The target takes a bane on their next power roll made before the end of their next turn.
+> ###### Raider's Awe
+>
+> *You execute a brutal strike that leaves your foe reeling. (Previously known as "Shock and Awe")*
+>
+> | **Melee, Ranged, Strike, Weapon** |     **Main action** |
+> | --------------------------------- | ------------------: |
+> | **📏 Melee 1 or ranged 10**       | **🎯 One creature** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 3 + M or A damage
+> - **12-16:** 6 + M or A damage
+> - **17+:** 8 + M or A damage
+>
+> **Effect:** The target takes a bane on their next power roll made before the end of their next turn.
 
 #### Ranger
 
@@ -542,19 +542,19 @@ You wear medium armor and wield a bow and a medium weapon.
 
 ##### Signature Ability
 
-###### Hamstring Shot
-
-*A well-placed shot leaves your enemy struggling to move.*
-
-| **Ranged, Strike, Weapon** |     **Main action** |
-| -------------------------- | ------------------: |
-| **📏 Ranged 10**           | **🎯 One creature** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 3 + M or A damage; A < WEAK, slowed (save ends)
-- **12-16:** 5 + M or A damage; A < AVERAGE, slowed (save ends)
-- **17+:** 7 + M or A damage; A < STRONG, slowed (save ends)
+> ###### Hamstring Shot
+>
+> *A well-placed shot leaves your enemy struggling to move.*
+>
+> | **Ranged, Strike, Weapon** |     **Main action** |
+> | -------------------------- | ------------------: |
+> | **📏 Ranged 10**           | **🎯 One creature** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 3 + M or A damage; A < WEAK, slowed (save ends)
+> - **12-16:** 5 + M or A damage; A < AVERAGE, slowed (save ends)
+> - **17+:** 7 + M or A damage; A < STRONG, slowed (save ends)
 
 #### Rapid-Fire
 
@@ -578,19 +578,19 @@ You wear light armor and wield a bow.
 
 ##### Signature Ability
 
-###### Two Shot
-
-*When you fire two arrows back-to-back, both hit their mark.*
-
-| **Ranged, Strike, Weapon** |                 **Main action** |
-| -------------------------- | ------------------------------: |
-| **📏 Ranged 12**           | **🎯 Two creatures or objects** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 4 damage
-- **12-16:** 6 damage
-- **17+:** 8 damage
+> ###### Two Shot
+>
+> *When you fire two arrows back-to-back, both hit their mark.*
+>
+> | **Ranged, Strike, Weapon** |                 **Main action** |
+> | -------------------------- | ------------------------------: |
+> | **📏 Ranged 12**           | **🎯 Two creatures or objects** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 4 damage
+> - **12-16:** 6 damage
+> - **17+:** 8 damage
 
 #### Retiarius
 
@@ -614,19 +614,19 @@ You wear light armor and wield several ensnaring weapons and a polearm.
 
 ##### Signature Ability
 
-###### Net and Stab
-
-*The well-thrown net that follows your main attack leaves your foes right where you want them.*
-
-| **Melee, Strike, Weapon** |     **Main action** |
-| ------------------------- | ------------------: |
-| **📏 Melee 2**            | **🎯 One creature** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 4 + M or A damage; A < WEAK, slowed (EoT)
-- **12-16:** 6 + M or A damage; A < AVERAGE, slowed (EoT)
-- **17+:** 8 + M or A damage; A < STRONG, restrained (EoT)
+> ###### Net and Stab
+>
+> *The well-thrown net that follows your main attack leaves your foes right where you want them.*
+>
+> | **Melee, Strike, Weapon** |     **Main action** |
+> | ------------------------- | ------------------: |
+> | **📏 Melee 2**            | **🎯 One creature** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 4 + M or A damage; A < WEAK, slowed (EoT)
+> - **12-16:** 6 + M or A damage; A < AVERAGE, slowed (EoT)
+> - **17+:** 8 + M or A damage; A < STRONG, restrained (EoT)
 
 #### Shining Armor
 
@@ -646,21 +646,21 @@ You wear heavy armor and wield a shield and a medium weapon.
 
 ##### Signature Ability
 
-###### Protective Attack
-
-*The strength of your assault makes it impossible for your foe to ignore you.*
-
-| **Melee, Strike, Weapon** |     **Main action** |
-| ------------------------- | ------------------: |
-| **📏 Melee 1**            | **🎯 One creature** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 5 + M or A damage
-- **12-16:** 8 + M or A damage
-- **17+:** 11 + M or A damage
-
-**Effect:** The target is taunted until the end of their next turn.
+> ###### Protective Attack
+>
+> *The strength of your assault makes it impossible for your foe to ignore you.*
+>
+> | **Melee, Strike, Weapon** |     **Main action** |
+> | ------------------------- | ------------------: |
+> | **📏 Melee 1**            | **🎯 One creature** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 5 + M or A damage
+> - **12-16:** 8 + M or A damage
+> - **17+:** 11 + M or A damage
+>
+> **Effect:** The target is taunted until the end of their next turn.
 
 #### Sniper
 
@@ -682,21 +682,21 @@ You wear no armor and wield a bow.
 
 ##### Signature Ability
 
-###### Patient Shot
-
-*Breathe... aim... wait... then strike!*
-
-| **Ranged, Strike, Weapon** |     **Main action** |
-| -------------------------- | ------------------: |
-| **📏 Ranged 15**           | **🎯 One creature** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 3 + M or A damage
-- **12-16:** 6 + M or A damage
-- **17+:** 13 + M or A damage
-
-**Effect:** If you don't take a move action this turn, this strike deals extra damage equal to your Might or Agility score (your choice).
+> ###### Patient Shot
+>
+> *Breathe... aim... wait... then strike!*
+>
+> | **Ranged, Strike, Weapon** |     **Main action** |
+> | -------------------------- | ------------------: |
+> | **📏 Ranged 15**           | **🎯 One creature** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 3 + M or A damage
+> - **12-16:** 6 + M or A damage
+> - **17+:** 13 + M or A damage
+>
+> **Effect:** If you don't take a move action this turn, this strike deals extra damage equal to your Might or Agility score (your choice).
 
 #### Spellsword
 
@@ -718,21 +718,21 @@ You wear light armor and wield a shield and a medium weapon.
 
 ##### Signature Ability
 
-###### Leaping Lightning
-
-*Lightning jumps from your weapon as you strike to harm a nearby foe.*
-
-| **Magic, Melee, Strike, Weapon** |               **Main action** |
-| -------------------------------- | ----------------------------: |
-| **📏 Melee 1**                   | **🎯 One creature or object** |
-
-**Power Roll + Might, Reason, Intuition, or Presence:**
-
-- **≤11:** 5 + M, R, I, or P lightning damage
-- **12-16:** 8 + M, R, I, or P lightning damage
-- **17+:** 11 + M, R, I, or P lightning damage
-
-**Effect:** A creature or object of your choice within 2 squares of the target takes lightning damage equal to the characteristic score used for this ability's power roll.
+> ###### Leaping Lightning
+>
+> *Lightning jumps from your weapon as you strike to harm a nearby foe.*
+>
+> | **Magic, Melee, Strike, Weapon** |               **Main action** |
+> | -------------------------------- | ----------------------------: |
+> | **📏 Melee 1**                   | **🎯 One creature or object** |
+>
+> **Power Roll + Might, Reason, Intuition, or Presence:**
+>
+> - **≤11:** 5 + M, R, I, or P lightning damage
+> - **12-16:** 8 + M, R, I, or P lightning damage
+> - **17+:** 11 + M, R, I, or P lightning damage
+>
+> **Effect:** A creature or object of your choice within 2 squares of the target takes lightning damage equal to the characteristic score used for this ability's power roll.
 
 #### Stick and Robe
 
@@ -756,19 +756,19 @@ You wear light armor and wield a polearm.
 
 ##### Signature Ability
 
-###### Where I Want You
-
-*When your stick speaks, your enemy moves.*
-
-| **Melee, Strike, Weapon** |     **Main action** |
-| ------------------------- | ------------------: |
-| **📏 Melee 2**            | **🎯 One creature** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 4 + M or A damage
-- **12-16:** 7 + M or A damage; slide 1
-- **17+:** 10 + M or A damage; slide 3
+> ###### Where I Want You
+>
+> *When your stick speaks, your enemy moves.*
+>
+> | **Melee, Strike, Weapon** |     **Main action** |
+> | ------------------------- | ------------------: |
+> | **📏 Melee 2**            | **🎯 One creature** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 4 + M or A damage
+> - **12-16:** 7 + M or A damage; slide 1
+> - **17+:** 10 + M or A damage; slide 3
 
 #### Swashbuckler
 
@@ -790,21 +790,21 @@ You wear light armor and wield a medium weapon.
 
 ##### Signature Ability
 
-###### Fancy Footwork
-
-*All combat is a dance—and you'll be the one leading.*
-
-| **Melee, Strike, Weapon** |     **Main action** |
-| ------------------------- | ------------------: |
-| **📏 Melee 1**            | **🎯 One creature** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 5 + M or A damage
-- **12-16:** 7 + M or A damage; push 1
-- **17+:** 10 + M or A damage; push 2
-
-**Effect:** You can shift into any square the target leaves after you push them.
+> ###### Fancy Footwork
+>
+> *All combat is a dance—and you'll be the one leading.*
+>
+> | **Melee, Strike, Weapon** |     **Main action** |
+> | ------------------------- | ------------------: |
+> | **📏 Melee 1**            | **🎯 One creature** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 5 + M or A damage
+> - **12-16:** 7 + M or A damage; push 1
+> - **17+:** 10 + M or A damage; push 2
+>
+> **Effect:** You can shift into any square the target leaves after you push them.
 
 #### Sword and Board
 
@@ -826,19 +826,19 @@ You wear medium armor and wield a shield and a medium weapon.
 
 ##### Signature Ability
 
-###### Shield Bash
-
-*In your hands, a shield isn't just for protection.*
-
-| **Melee, Strike, Weapon** |     **Main action** |
-| ------------------------- | ------------------: |
-| **📏 Melee 1**            | **🎯 One creature** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 4 + M or A damage; push 1
-- **12-16:** 7 + M or A damage; push 2
-- **17+:** 9 + M or A damage; push 3; M < STRONG, prone
+> ###### Shield Bash
+>
+> *In your hands, a shield isn't just for protection.*
+>
+> | **Melee, Strike, Weapon** |     **Main action** |
+> | ------------------------- | ------------------: |
+> | **📏 Melee 1**            | **🎯 One creature** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 4 + M or A damage; push 1
+> - **12-16:** 7 + M or A damage; push 2
+> - **17+:** 9 + M or A damage; push 3; M < STRONG, prone
 
 #### Warrior Priest
 
@@ -860,21 +860,21 @@ You wear heavy armor and wield a light weapon.
 
 ##### Signature Ability
 
-###### Weakening Brand
-
-*The impact of your weapon brands your target for destruction.*
-
-| **Magic, Melee, Strike, Weapon** |               **Main action** |
-| -------------------------------- | ----------------------------: |
-| **📏 Melee 1**                   | **🎯 One creature or object** |
-
-**Power Roll + Might, Reason, Intuition, or Presence:**
-
-- **≤11:** 3 + M, R, I, or P holy damage
-- **12-16:** 5 + M, R, I, or P holy damage
-- **17+:** 8 + M, R, I, or P holy damage
-
-**Effect:** Until the end of the target's next turn, they have damage weakness equal to the characteristic score used for this ability's power roll.
+> ###### Weakening Brand
+>
+> *The impact of your weapon brands your target for destruction.*
+>
+> | **Magic, Melee, Strike, Weapon** |               **Main action** |
+> | -------------------------------- | ----------------------------: |
+> | **📏 Melee 1**                   | **🎯 One creature or object** |
+>
+> **Power Roll + Might, Reason, Intuition, or Presence:**
+>
+> - **≤11:** 3 + M, R, I, or P holy damage
+> - **12-16:** 5 + M, R, I, or P holy damage
+> - **17+:** 8 + M, R, I, or P holy damage
+>
+> **Effect:** Until the end of the target's next turn, they have damage weakness equal to the characteristic score used for this ability's power roll.
 
 #### Whirlwind
 
@@ -896,19 +896,19 @@ You wear no armor and wield a whip.
 
 ##### Signature Ability
 
-###### Extension of My Arm
-
-*When you draw your whip back after an attack, your enemy is drawn ever closer.*
-
-| **Melee, Strike, Weapon** |     **Main action** |
-| ------------------------- | ------------------: |
-| **📏 Melee 3**            | **🎯 One creature** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 4 + M or A damage; vertical pull 1
-- **12-16:** 7 + M or A damage; vertical pull 2
-- **17+:** 10 + M or A damage; vertical pull 3
+> ###### Extension of My Arm
+>
+> *When you draw your whip back after an attack, your enemy is drawn ever closer.*
+>
+> | **Melee, Strike, Weapon** |     **Main action** |
+> | ------------------------- | ------------------: |
+> | **📏 Melee 3**            | **🎯 One creature** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 4 + M or A damage; vertical pull 1
+> - **12-16:** 7 + M or A damage; vertical pull 2
+> - **17+:** 10 + M or A damage; vertical pull 3
 
 ### Optional Rule: Losing Equipment
 

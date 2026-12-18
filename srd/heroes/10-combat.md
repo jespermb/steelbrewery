@@ -202,17 +202,17 @@ If you are on the ground and adjacent to a creature who is beneath the ground wh
 
 If a creature who can't burrow wants to dig into the ground, they can use the following ability provided their speed is 2 or more.
 
-###### Claw Dirt
-
-| **-**       | **Maneuver** |
-| ----------- | -----------: |
-| **📏 Self** |  **🎯 Self** |
-
-**Power Roll + Might:**
-
-- **≤11:** You can move 1 square into, out of, or through ground you are touching that can be burrowed through, and you are slowed and weakened (EoT).
-- **12-16:** You can use your main action this turn to move 1 square into, out of, or through ground you are touching that can be burrowed through, and you are slowed (EoT).
-- **17+:** You can move 1 square into, out of, or through ground you are touching that can be burrowed through.
+> ###### Claw Dirt
+>
+> | **-**       | **Maneuver** |
+> | ----------- | -----------: |
+> | **📏 Self** |  **🎯 Self** |
+>
+> **Power Roll + Might:**
+>
+> - **≤11:** You can move 1 square into, out of, or through ground you are touching that can be burrowed through, and you are slowed and weakened (EoT).
+> - **12-16:** You can use your main action this turn to move 1 square into, out of, or through ground you are touching that can be burrowed through, and you are slowed (EoT).
+> - **17+:** You can move 1 square into, out of, or through ground you are touching that can be burrowed through.
 
 ###### Burrowing Forced Movement
 
@@ -562,29 +562,29 @@ Every hero has two standard free strike abilities available to them. Your class 
 
 A melee weapon free strike is a melee strike made with an unarmed strike or an improvised weapon. A ranged weapon free strike is a ranged strike made with an improvised weapon. At the Director's discretion, the damage type of an improvised weapon can change based on the object used. For example, if you use a burning torch as an improvised weapon, it could deal fire damage when used for a free strike.
 
-###### Melee Weapon Free Strike
+> ###### Melee Weapon Free Strike
+>
+> | **Charge, Melee, Strike, Weapon** |               **Main action** |
+> | -------------------------------- | ----------------------------: |
+> | **📏 Melee 1**                   | **🎯 One creature or object** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 2 + M or A damage
+> - **12-16:** 5 + M or A damage
+> - **17+:** 7 + M or A damage
 
-| **Charge, Melee, Stike, Weapon** |               **Main action** |
-| -------------------------------- | ----------------------------: |
-| **📏 Melee 1**                   | **🎯 One creature or object** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 2 + M or A damage
-- **12-16:** 5 + M or A damage
-- **17+:** 7 + M or A damage
-
-###### Ranged Weapon Free Strike
-
-| **Ranged, Stike, Weapon** |               **Main action** |
-| ------------------------- | ----------------------------: |
-| **📏 Ranged 5**           | **🎯 One creature or object** |
-
-**Power Roll + Might or Agility:**
-
-- **≤11:** 2 + M or A damage
-- **12-16:** 4 + M or A damage
-- **17+:** 6 + M or A damage
+> ###### Ranged Weapon Free Strike
+>
+> | **Ranged, Strike, Weapon** |               **Main action** |
+> | ------------------------- | ----------------------------: |
+> | **📏 Ranged 5**           | **🎯 One creature or object** |
+>
+> **Power Roll + Might or Agility:**
+>
+> - **≤11:** 2 + M or A damage
+> - **12-16:** 4 + M or A damage
+> - **17+:** 6 + M or A damage
 
 ### Flanking
 

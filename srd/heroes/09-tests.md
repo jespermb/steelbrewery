@@ -522,7 +522,7 @@ For example, when an ally tries to pick a jailer's pocket, you might attempt to 
 
 ### Hide and Sneak
 
-Hiding and sneaking are important tools for heroes and their foes. You might want to avoid another creature's notice to eavesdrop on conver sations, steal items, set up an ambush, or avoid a combat encounter.
+Hiding and sneaking are important tools for heroes and their foes. You might want to avoid another creature's notice to eavesdrop on conversations, steal items, set up an ambush, or avoid a combat encounter.
 
 #### Hiding
 
